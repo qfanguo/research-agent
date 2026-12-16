@@ -150,27 +150,35 @@ class Processor:
         5. PENALIZE PROMOTIONAL CONTENT: If the content is an event announcement, webinar, sales pitch, or a simple "join us" call to action, set relevance_score to 1-3. We want technical depth, not ads.
         """
 
-    async def _process_chunk(self, batch: List[Dict[str, Any]]) -> None:
-        async with self.sem:
-            try:
+    async def _process_chunk(self, batch: List[Dict[str, Any]], depth: int = 0) -> None:
+        try:
+            async with self.sem:
                 response = await self._generate(self._build_prompt(batch), json_mode=True)
-                parsed = json.loads(self._repair_json(response.text), strict=False)
-                entries = parsed.get("items", []) if isinstance(parsed, dict) else parsed
-                by_id = {}
-                for pos, entry in enumerate(entries if isinstance(entries, list) else []):
-                    if isinstance(entry, dict):
-                        try:
-                            key = int(entry.get("id", pos))
-                        except (TypeError, ValueError):
-                            key = pos
-                        by_id[key] = entry
-                for idx, item in enumerate(batch):
-                    result = by_id.get(idx)
-                    item['processed'] = result if result else self._error_result("missing from model output")
-            except Exception as e:
-                print(f"Error processing batch of {len(batch)} (first: {batch[0].get('title')}): {repr(e)[:300]}")
-                for item in batch:
-                    item['processed'] = self._error_result(e)
+            parsed = json.loads(self._repair_json(response.text), strict=False)
+            entries = parsed.get("items", []) if isinstance(parsed, dict) else parsed
+            by_id = {}
+            for pos, entry in enumerate(entries if isinstance(entries, list) else []):
+                if isinstance(entry, dict):
+                    try:
+                        key = int(entry.get("id", pos))
+                    except (TypeError, ValueError):
+                        key = pos
+                    by_id[key] = entry
+            for idx, item in enumerate(batch):
+                result = by_id.get(idx)
+                item['processed'] = result if result else self._error_result("missing from model output")
+        except Exception as e:
+            all_dead = all(m in self.dead_models for m in self.models)
+            if depth == 0 and len(batch) > 3 and not all_dead:
+                # Malformed output on a big batch: retry once as two smaller batches.
+                print(f"Batch of {len(batch)} failed ({repr(e)[:120]}), retrying as two halves")
+                half = len(batch) // 2
+                await self._process_chunk(batch[:half], depth + 1)
+                await self._process_chunk(batch[half:], depth + 1)
+                return
+            print(f"Error processing batch of {len(batch)} (first: {batch[0].get('title')}): {repr(e)[:300]}")
+            for item in batch:
+                item['processed'] = self._error_result(e)
 
     async def process_batch(self, items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
         """Processes items in chunks of BATCH_SIZE per model call."""
