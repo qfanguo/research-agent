@@ -9,70 +9,123 @@ except ImportError:
         import google.genai as genai
     except ImportError:
         raise ImportError("Could not find 'google-genai' package. Please run: pip install google-genai")
+from types import SimpleNamespace
 from typing import Dict, Any, List
+import httpx
 from . import config
 
-# Models tried in order. A model that fails hard (quota exhausted, not found,
-# billing, overloaded after retries) is skipped for the rest of the run.
-# Override with GEMINI_MODELS="model-a,model-b".
-DEFAULT_MODELS = ["gemini-3-flash-preview", "gemini-3.6-flash", "gemini-3.1-flash-lite"]
-BATCH_SIZE = 12  # free tier allows ~20 requests/day/model
+# Every (provider, key, model) combination is a "route". Routes are tried in
+# order; one that fails hard (daily quota, bad key, not found, billing, or
+# still failing after retries) is skipped for the rest of the run.
+# Free-tier quotas are per project/account AND per model, so each route has
+# its own daily allowance (Gemini free tier: 20 requests/day/model).
+GEMINI_PRIMARY = ["gemini-4-hydrogen", "gemini-3-flash-preview", "gemini-3.6-flash"]
+GEMINI_LITE = ["gemini-3.1-flash-lite"]
+OPENROUTER_MODELS = ["z-ai/glm-5.3:free", "nvidia/nemotron-3-ultra-550b-a55b:free", "google/gemma-4-31b-it:free"]
+BATCH_SIZE = 12  # ~13 calls/day for ~150 items
+
+
+class LLMError(Exception):
+    def __init__(self, code, message):
+        super().__init__(f"{code} {message}")
+        self.code = code
 
 
 class Processor:
     def __init__(self):
-        api_key = os.environ.get("GEMINI_API_KEY")
-        if not api_key:
-            raise ValueError("GEMINI_API_KEY environment variable not set")
+        # Each key should come from a different project/account: free quota is per project.
+        key_names = ["GEMINI_API_KEY"] + [f"GEMINI_API_KEY_{n}" for n in range(2, 6)]
+        gemini_keys = [os.environ.get(k, "").strip() for k in key_names]
+        gemini_keys = [k for k in gemini_keys if k]
+        or_key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+        if not gemini_keys and not or_key:
+            raise ValueError("Set GEMINI_API_KEY / GEMINI_API_KEY_2 and/or OPENROUTER_API_KEY")
+
         # Preview models (e.g. gemini-3-flash-preview) are only served on v1beta.
-        self.client = genai.Client(api_key=api_key, http_options={"api_version": "v1beta"})
-        env_models = os.environ.get("GEMINI_MODELS", "").strip()
-        self.models = [m.strip() for m in env_models.split(",") if m.strip()] or list(DEFAULT_MODELS)
-        self.dead_models = set()
-        # Free tier has low per-minute limits: keep concurrency small.
+        clients = [genai.Client(api_key=k, http_options={"api_version": "v1beta"}) for k in gemini_keys]
+        self.or_key = or_key
+
+        def gem(models):
+            return [{"id": f"gemini#{i + 1}:{m}", "kind": "gemini", "client": c, "model": m}
+                    for m in models for i, c in enumerate(clients)]
+
+        routes = gem(GEMINI_PRIMARY)
+        if or_key:
+            routes += [{"id": f"openrouter:{m}", "kind": "openrouter", "model": m} for m in OPENROUTER_MODELS]
+        routes += gem(GEMINI_LITE)
+        self.routes = routes
+        self.dead = set()
+        # Free tiers have low per-minute limits: keep concurrency small.
         self.sem = asyncio.Semaphore(1)
         self.max_retries = 3
 
     @property
     def model_name(self):
-        for m in self.models:
-            if m not in self.dead_models:
-                return m
-        return self.models[-1]
+        for r in self.routes:
+            if r["id"] not in self.dead:
+                return r["id"]
+        return "none"
+
+    @property
+    def all_dead(self):
+        return all(r["id"] in self.dead for r in self.routes)
+
+    async def _call_openrouter(self, model: str, prompt: str, json_mode: bool):
+        body = {"model": model, "messages": [{"role": "user", "content": prompt}]}
+        if json_mode:
+            body["response_format"] = {"type": "json_object"}
+        async with httpx.AsyncClient(timeout=300) as c:
+            r = await c.post(
+                "https://openrouter.ai/api/v1/chat/completions",
+                headers={"Authorization": f"Bearer {self.or_key}",
+                         "X-Title": "research-digest"},
+                json=body,
+            )
+        try:
+            d = r.json()
+        except Exception:
+            raise LLMError(r.status_code, r.text[:200])
+        if r.status_code != 200 or "choices" not in d:
+            err = d.get("error", {}) if isinstance(d, dict) else {}
+            raise LLMError(err.get("code", r.status_code) if isinstance(err.get("code"), int) else r.status_code,
+                           str(err.get("message", d))[:300])
+        return SimpleNamespace(text=d["choices"][0]["message"].get("content") or "")
+
+    async def _call(self, route, prompt: str, json_mode: bool):
+        if route["kind"] == "openrouter":
+            return await self._call_openrouter(route["model"], prompt, json_mode)
+        kwargs = {"model": route["model"], "contents": prompt}
+        if json_mode:
+            kwargs["config"] = {"response_mime_type": "application/json"}
+        return await route["client"].aio.models.generate_content(**kwargs)
 
     async def _generate(self, prompt: str, json_mode: bool = False):
-        """Calls Gemini, retrying transient errors and falling back to the next model."""
-        cfg = {"response_mime_type": "application/json"} if json_mode else None
+        """Tries each route in order, retrying transient errors before moving on."""
         last_err = None
-        for model in self.models:
-            if model in self.dead_models:
+        for route in self.routes:
+            if route["id"] in self.dead:
                 continue
             for attempt in range(self.max_retries):
                 try:
-                    kwargs = {"model": model, "contents": prompt}
-                    if cfg:
-                        kwargs["config"] = cfg
-                    response = await asyncio.wait_for(
-                        self.client.aio.models.generate_content(**kwargs), timeout=180
-                    )
+                    response = await asyncio.wait_for(self._call(route, prompt, json_mode), timeout=300)
                     if not (response.text or "").strip():
                         raise ValueError("empty response")
                     return response
                 except Exception as e:
                     last_err = e
                     code = getattr(e, "code", None)
-                    msg = str(e)
+                    msg = str(e).lower()
                     hard = code in (400, 401, 402, 403, 404) or (
-                        code == 429 and ("PerDay" in msg or "per day" in msg.lower())
+                        code == 429 and ("perday" in msg or "per day" in msg or "per-day" in msg)
                     )
                     if hard:
                         break
                     if attempt < self.max_retries - 1:
                         wait = 20 * (attempt + 1) if code in (429, 503) else 2 ** attempt
                         await asyncio.sleep(wait)
-            print(f"[Processor] Model {model} unavailable, falling back: {repr(last_err)[:200]}")
-            self.dead_models.add(model)
-        raise last_err or RuntimeError("no models available")
+            print(f"[Processor] Route {route['id']} unavailable, falling back: {repr(last_err)[:200]}")
+            self.dead.add(route["id"])
+        raise last_err or RuntimeError("no LLM routes available")
 
     def _repair_json(self, text: str) -> str:
         """
@@ -168,7 +221,7 @@ class Processor:
                 result = by_id.get(idx)
                 item['processed'] = result if result else self._error_result("missing from model output")
         except Exception as e:
-            all_dead = all(m in self.dead_models for m in self.models)
+            all_dead = self.all_dead
             if depth == 0 and len(batch) > 3 and not all_dead:
                 # Malformed output on a big batch: retry once as two smaller batches.
                 print(f"Batch of {len(batch)} failed ({repr(e)[:120]}), retrying as two halves")
@@ -185,10 +238,10 @@ class Processor:
         for item in items:
             self._categorize(item)
         chunks = [items[i:i + BATCH_SIZE] for i in range(0, len(items), BATCH_SIZE)]
-        print(f"[Processor] {len(items)} items in {len(chunks)} calls, models: {self.models}")
+        print(f"[Processor] {len(items)} items in {len(chunks)} calls, routes: {[r['id'] for r in self.routes]}")
         await asyncio.gather(*(self._process_chunk(c) for c in chunks))
         failed = sum(1 for i in items if i.get('processed', {}).get('_error'))
-        print(f"[Processor] Done: {len(items) - failed} ok, {failed} failed. Active model: {self.model_name}")
+        print(f"[Processor] Done: {len(items) - failed} ok, {failed} failed. Active route: {self.model_name}")
         return items
 
     async def generate_global_summary(self, items: List[Dict[str, Any]]) -> str:
