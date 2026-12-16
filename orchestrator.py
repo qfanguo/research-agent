@@ -79,10 +79,19 @@ async def main():
             processor = Processor()
     else:
         # 2. Process (Summarize & Score)
-        print("Stage 2: Processing content with Gemini in parallel...")
+        print("Stage 2: Processing content with Gemini in batches...")
         processor = Processor()
         processed_items = await processor.process_batch(raw_items)
         print("Processing complete.")
+
+        # Fail loudly instead of emailing an empty digest when the LLM is down
+        # (bad key, quota, billing). A failed run makes GitHub send a notification.
+        failed = sum(1 for i in processed_items if i.get('processed', {}).get('_error'))
+        if failed > len(processed_items) * 0.5:
+            print(f"ERROR: {failed}/{len(processed_items)} items failed LLM processing. Aborting without sending email.")
+            if os.path.exists("daily_digest.html"):
+                os.remove("daily_digest.html")
+            sys.exit(1)
 
     # 3. Curate
     print("Stage 3: Curating content...")

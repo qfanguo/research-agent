@@ -13,13 +13,10 @@ RSS_FEEDS = [
     "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",  # Community feed
     "https://deepmind.google/blog/rss.xml",
     "https://research.google/blog/rss",
-    "https://ai.meta.com/blog/rss/",
     "https://engineering.fb.com/feed/",
-    "https://mistral.ai/feed/rss2.xml",
 
     # --- Model Providers & Platforms ---
     "https://huggingface.co/blog/feed.xml",
-    "https://qwenlm.github.io/index.xml",  # Fixed Qwen blog URL
     "https://github.blog/feed/",  # GitHub Blog (for MCP, Copilot news etc.)
     "https://any-feeds.com/api/feeds/custom/cmkoaiogm0000lf04qmtirq2g/rss.xml",  # Cursor
     # "https://blogs.microsoft.com/ai/feed/",  # Microsoft AI Blog (Frequently returns 403 in CI)
@@ -37,7 +34,6 @@ RSS_FEEDS = [
     # --- Tech Company Engineering Blogs ---
     "https://netflixtechblog.com/feed",
     "https://engineering.atspotify.com/feed/",
-    "https://engineering.linkedin.com/blog.rss.html",
     "https://github.com/Tencent.atom",
 
     # --- Academic & Research ---

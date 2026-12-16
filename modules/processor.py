@@ -12,38 +12,83 @@ except ImportError:
 from typing import Dict, Any, List
 from . import config
 
+# Models tried in order. A model that fails hard (quota exhausted, not found,
+# billing, overloaded after retries) is skipped for the rest of the run.
+# Override with GEMINI_MODELS="model-a,model-b".
+DEFAULT_MODELS = ["gemini-3-flash-preview", "gemini-3.6-flash", "gemini-3.1-flash-lite"]
+BATCH_SIZE = 12  # free tier allows ~20 requests/day/model
+
+
 class Processor:
     def __init__(self):
         api_key = os.environ.get("GEMINI_API_KEY")
         if not api_key:
             raise ValueError("GEMINI_API_KEY environment variable not set")
-        self.client = genai.Client(api_key=api_key)
-        # Correct model ID
-        self.model_name = "gemini-3-flash-preview" 
-        # Add a semaphore to limit concurrent API calls
-        self.sem = asyncio.Semaphore(5)
-        self.max_retries = 3 
+        # Preview models (e.g. gemini-3-flash-preview) are only served on v1beta.
+        self.client = genai.Client(api_key=api_key, http_options={"api_version": "v1beta"})
+        env_models = os.environ.get("GEMINI_MODELS", "").strip()
+        self.models = [m.strip() for m in env_models.split(",") if m.strip()] or list(DEFAULT_MODELS)
+        self.dead_models = set()
+        # Free tier has low per-minute limits: keep concurrency small.
+        self.sem = asyncio.Semaphore(1)
+        self.max_retries = 3
+
+    @property
+    def model_name(self):
+        for m in self.models:
+            if m not in self.dead_models:
+                return m
+        return self.models[-1]
+
+    async def _generate(self, prompt: str, json_mode: bool = False):
+        """Calls Gemini, retrying transient errors and falling back to the next model."""
+        cfg = {"response_mime_type": "application/json"} if json_mode else None
+        last_err = None
+        for model in self.models:
+            if model in self.dead_models:
+                continue
+            for attempt in range(self.max_retries):
+                try:
+                    kwargs = {"model": model, "contents": prompt}
+                    if cfg:
+                        kwargs["config"] = cfg
+                    response = await asyncio.wait_for(
+                        self.client.aio.models.generate_content(**kwargs), timeout=180
+                    )
+                    if not (response.text or "").strip():
+                        raise ValueError("empty response")
+                    return response
+                except Exception as e:
+                    last_err = e
+                    code = getattr(e, "code", None)
+                    msg = str(e)
+                    hard = code in (400, 401, 402, 403, 404) or (
+                        code == 429 and ("PerDay" in msg or "per day" in msg.lower())
+                    )
+                    if hard:
+                        break
+                    if attempt < self.max_retries - 1:
+                        wait = 20 * (attempt + 1) if code in (429, 503) else 2 ** attempt
+                        await asyncio.sleep(wait)
+            print(f"[Processor] Model {model} unavailable, falling back: {repr(last_err)[:200]}")
+            self.dead_models.add(model)
+        raise last_err or RuntimeError("no models available")
 
     def _repair_json(self, text: str) -> str:
         """
         Fixes common AI JSON errors: trailing commas and improper LaTeX escapes.
         """
+        text = text.strip()
+        if text.startswith("```"):
+            text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
         # 1. Remove trailing commas before closing braces/brackets
         text = re.sub(r',\s*([\]}])', r'\1', text)
-        
         # 2. Fix improper backslashes (common in ArXiv LaTeX math)
-        # Avoid doubling if it's already doubled or part of a valid escape.
-        # We look for a backslash that is:
-        # - NOT preceded by another backslash (to avoid doubling valid \\)
-        # - NOT followed by a valid JSON escape char [\"/bfnrtu]
         text = re.sub(r'(?<!\\)\\(?!["\\/bfnrtu])', r'\\\\', text)
-        
         return text
 
-    async def process_item(self, item: Dict[str, Any]) -> Dict[str, Any]:
-        """
-        Sends the item content/summary to Gemini for scoring and summarization (Async).
-        """
+    @staticmethod
+    def _categorize(item: Dict[str, Any]) -> None:
         is_repo = "github.com" in item.get('link', '').lower()
         if is_repo:
             item['type'] = 'repo'
@@ -53,24 +98,36 @@ class Processor:
         elif item.get('type') == 'video':
             item['display_category'] = "Top Video"
         else:
-            # Default RSS/Blogs to Top News for a cleaner look, or Top Blog if preferred.
-            # AlphaSignal often uses "Top News".
             item['display_category'] = "Top News"
 
-        raw_summary = item.get('summary', '')
-        # Pre-process ArXiv math: Replace single backslashes in input to prevent AI from mimicking them.
-        sanitized_summary = raw_summary.replace("\\", " ")
+    @staticmethod
+    def _error_result(err) -> Dict[str, Any]:
+        return {
+            "summary": f"Error processing content: {repr(err)}",
+            "relevance_score": 0,
+            "one_sentence_takeaway": "Error.",
+            "tags": [],
+            "_error": True,
+        }
 
-        prompt = f"""
+    def _build_prompt(self, batch: List[Dict[str, Any]]) -> str:
+        blocks = []
+        for idx, item in enumerate(batch):
+            # Strip backslashes so the model doesn't mimic LaTeX escapes.
+            content = (item.get('summary', '') or '').replace("\\", " ")[:4000]
+            blocks.append(
+                f"### Item {idx}\nTitle: {item.get('title')}\nSource: {item.get('source')}\nContent: {content}"
+            )
+        items_text = "\n\n".join(blocks)
+        return f"""
         You are a research assistant for a Senior ML Engineer.
-        Analyze the following article/paper and extract key information.
+        Analyze EACH of the {len(batch)} articles/papers below independently and extract key information.
         Interests: {", ".join(config.USER_INTERESTS)}.
 
-        Title: {item.get('title')}
-        Source: {item.get('source')}
-        Content: {sanitized_summary}
+        {items_text}
 
-        Please provide a JSON response with:
+        Return a JSON object: {{"items": [ ... ]}} with exactly one entry per item above, each containing:
+        - id: Integer, the item number shown in "### Item N".
         - summary: A structured technical summary consisting of 3-4 bulleted points (using \n before each point). Focus on architecture and impact. Use **bold** for key terms.
         - key_results: List of 5 concise bullet points.
         - relevance_score: Integer 1-10.
@@ -80,7 +137,7 @@ class Processor:
           - "Framework Update": Major library release (LangChain, LlamaIndex, HF).
           - "Paper": ArXiv papers AND Deep Research Blogs (e.g. DeepMind DeepThink, Google Research).
           - "General News": General commentary, opinion pieces, low-technical news.
-        - one_sentence_takeaway: A snappy, subject-action-result takeaway (MAX 20 words). 
+        - one_sentence_takeaway: A snappy, subject-action-result takeaway (MAX 20 words).
           CRITICAL: Start with the organization, university, or lead author (e.g., "DeepMind introduces...", "Stanford Research shows...", "OpenAI launches...").
         - lead_institution: String. If this is a paper, extract the primary university or lab name. Otherwise use the source name.
         - tags: List of 5 keywords.
@@ -93,49 +150,38 @@ class Processor:
         5. PENALIZE PROMOTIONAL CONTENT: If the content is an event announcement, webinar, sales pitch, or a simple "join us" call to action, set relevance_score to 1-3. We want technical depth, not ads.
         """
 
+    async def _process_chunk(self, batch: List[Dict[str, Any]]) -> None:
         async with self.sem:
-            for attempt in range(self.max_retries):
-                try:
-                    # Use async client for parallel processing
-                    response = await self.client.aio.models.generate_content(
-                        model=self.model_name,
-                        contents=prompt,
-                        config={
-                            "response_mime_type": "application/json"
-                        }
-                    )
-                    
-                    text = response.text.strip()
-                    repaired_text = self._repair_json(text)
-                    result = json.loads(repaired_text)
-                    
-                    if isinstance(result, list) and len(result) > 0:
-                        result = result[0]
-                    
-                    if not isinstance(result, dict):
-                        result = {}
-
-                    item['processed'] = result
-                    return item
-                    
-                except Exception as e:
-                    if attempt < self.max_retries - 1:
-                        await asyncio.sleep(2 ** attempt)  # Exponential backoff
-                        continue
-                    else:
-                         print(f"Error processing {item.get('title')}: {repr(e)}")
-                         item['processed'] = {
-                            "summary": f"Error processing content: {repr(e)}",
-                            "relevance_score": 0,
-                            "one_sentence_takeaway": "Error.",
-                            "tags": []
-                         }
-                         return item
+            try:
+                response = await self._generate(self._build_prompt(batch), json_mode=True)
+                parsed = json.loads(self._repair_json(response.text), strict=False)
+                entries = parsed.get("items", []) if isinstance(parsed, dict) else parsed
+                by_id = {}
+                for pos, entry in enumerate(entries if isinstance(entries, list) else []):
+                    if isinstance(entry, dict):
+                        try:
+                            key = int(entry.get("id", pos))
+                        except (TypeError, ValueError):
+                            key = pos
+                        by_id[key] = entry
+                for idx, item in enumerate(batch):
+                    result = by_id.get(idx)
+                    item['processed'] = result if result else self._error_result("missing from model output")
+            except Exception as e:
+                print(f"Error processing batch of {len(batch)} (first: {batch[0].get('title')}): {repr(e)[:300]}")
+                for item in batch:
+                    item['processed'] = self._error_result(e)
 
     async def process_batch(self, items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
-        """Processes a batch of items in parallel."""
-        tasks = [self.process_item(item) for item in items]
-        return await asyncio.gather(*tasks)
+        """Processes items in chunks of BATCH_SIZE per model call."""
+        for item in items:
+            self._categorize(item)
+        chunks = [items[i:i + BATCH_SIZE] for i in range(0, len(items), BATCH_SIZE)]
+        print(f"[Processor] {len(items)} items in {len(chunks)} calls, models: {self.models}")
+        await asyncio.gather(*(self._process_chunk(c) for c in chunks))
+        failed = sum(1 for i in items if i.get('processed', {}).get('_error'))
+        print(f"[Processor] Done: {len(items) - failed} ok, {failed} failed. Active model: {self.model_name}")
+        return items
 
     async def generate_global_summary(self, items: List[Dict[str, Any]]) -> str:
         """Synthesizes a master summary from the top items (Async)."""
@@ -161,10 +207,7 @@ class Processor:
         """
 
         try:
-            response = await self.client.aio.models.generate_content(
-                model=self.model_name,
-                contents=prompt
-            )
+            response = await self._generate(prompt)
             return response.text.strip()
         except Exception as e:
             print(f"Error generating global summary: {e}")
@@ -245,12 +288,8 @@ class Processor:
         """
 
         try:
-            response = await self.client.aio.models.generate_content(
-                model=self.model_name,
-                contents=prompt,
-                config={"response_mime_type": "application/json"}
-            )
-            return json.loads(response.text)
+            response = await self._generate(prompt, json_mode=True)
+            return json.loads(self._repair_json(response.text), strict=False)
         except Exception as e:
             print(f"Error generating Saturday plan: {e}")
             return {"plan_html": "<p>Could not generate plan due to an error.</p>"}
