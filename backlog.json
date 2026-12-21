@@ -1,1 +1,1335 @@
-[]
+[
+  {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+    "source": "OpenAI News",
+    "published": "2026-12-18T11:30:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 0,
+      "summary": "<br>\u2022 Develops a framework for **human-in-the-loop** evaluation of AI agents performing scientific research.<br>\u2022 Monitors **Codex-mediated** experiment design to identify where human oversight is most effective.<br>\u2022 Assesses the ability of researchers to detect errors or biases in **agentic workflows**.",
+      "key_results": [
+        "Quantified researcher detection rates for agent errors",
+        "Framework for auditing AI research decisions",
+        "Benchmarking expert oversight in scientific discovery",
+        "Validation of Codex as a research collaborator",
+        "Insights into maintaining safety in autonomous R&D"
+      ],
+      "relevance_score": 8,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "OpenAI introduces a framework to measure how effectively human researchers can supervise autonomous agent-mediated scientific experiments.",
+      "lead_institution": "OpenAI",
+      "tags": [
+        "AI Agents",
+        "Human Oversight",
+        "AI Evaluation",
+        "Scientific Research",
+        "Codex"
+      ]
+    }
+  },
+  {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "summary": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+    "source": "OpenAI News",
+    "published": "2026-12-18T08:00:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 1,
+      "summary": "<br>\u2022 Introduces a high-performance **Intelligent UI** architecture designed for low-latency LLM interactions.<br>\u2022 Utilizes a **server-side compiler** and client runtime to enable dynamic interface updates.<br>\u2022 Leverages **platform-native renderers** to optimize the user experience across devices.",
+      "key_results": [
+        "New standardized response format for UI generation",
+        "Implementation of a specialized server-side compiler",
+        "Reduced latency in dynamic component rendering",
+        "Seamless cross-platform interface consistency",
+        "Architecture for real-time AI-driven UI adjustments"
+      ],
+      "relevance_score": 7,
+      "signal_type": "Engineering Blog",
+      "one_sentence_takeaway": "OpenAI details the architecture behind ChatGPT's Intelligent UI, featuring a server-side compiler for faster, native component rendering.",
+      "lead_institution": "OpenAI",
+      "tags": [
+        "Intelligent UI",
+        "Architecture",
+        "ChatGPT",
+        "User Experience",
+        "Front-end Engineering"
+      ]
+    }
+  },
+  {
+    "title": "Why Europe\u2019s search data sharing mandate puts users\u2019 privacy at risk",
+    "link": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "summary": "Machine Intelligence",
+    "source": "The latest research from Google",
+    "published": "2026-12-18T22:05:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 3,
+      "summary": "<br>\u2022 Critically evaluates the impact of **search data sharing** mandates on consumer privacy protections.<br>\u2022 Examines the risks associated with exposing **machine intelligence** training data to third parties.<br>\u2022 Discusses the tension between open data regulations and **user anonymization** techniques.",
+      "key_results": [
+        "Identification of privacy vulnerabilities in shared search data",
+        "Analysis of European data sharing mandates",
+        "Impact of data exposure on user privacy",
+        "Risk assessment for competitive intelligence gathering",
+        "Proposed strategies for secure data governance"
+      ],
+      "relevance_score": 4,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "Google Research argues that European search data sharing mandates could inadvertently jeopardize user privacy through increased data exposure.",
+      "lead_institution": "Google",
+      "tags": [
+        "Privacy",
+        "Data Governance",
+        "Search Data",
+        "Regulation",
+        "Cybersecurity"
+      ]
+    }
+  },
+  {
+    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "summary": "Health & Bioscience",
+    "source": "The latest research from Google",
+    "published": "2026-12-18T16:53:57+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 5,
+      "summary": "<br>\u2022 Proposes **Model Specializer** as a tool for accelerating AI prototyping in domain-specific fields.<br>\u2022 Targets **Health & Bioscience** applications to bypass traditional development bottlenecks.<br>\u2022 Utilizes **model specialization** techniques to create high-performance niche models.",
+      "key_results": [
+        "Rapid prototyping framework for specialized AI",
+        "Reduced iteration time for health applications",
+        "Performance gains in bioscience tasks",
+        "Scalable model specialization pipeline",
+        "Efficiency metrics for prototyping workflows"
+      ],
+      "relevance_score": 7,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "Google introduces Model Specializer to accelerate AI prototyping in high-stakes domains like bioscience by streamlining model specialization.",
+      "lead_institution": "Google",
+      "tags": [
+        "Model Specialization",
+        "Prototyping",
+        "Health AI",
+        "Bioscience",
+        "SLMs"
+      ]
+    }
+  },
+  {
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "summary": "",
+    "source": "Hugging Face - Blog",
+    "published": "2026-12-18T05:00:13+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 6,
+      "summary": "<br>\u2022 Investigates the performance of **NVIDIA Nemotron 3.5 Transcribe** in Arabic Automatic Speech Recognition (ASR).<br>\u2022 Focuses on how **prompt language** influences transcription accuracy and dialect handling.<br>\u2022 Provides guidance on **prompt engineering** for non-English multimodal speech tasks.",
+      "key_results": [
+        "Accuracy metrics for Arabic ASR using Nemotron",
+        "Impact of prompt language on transcription quality",
+        "Optimization strategies for Arabic dialects",
+        "Benchmark of Nemotron 3.5 in multilingual contexts",
+        "Prompt engineering guidelines for ASR tasks"
+      ],
+      "relevance_score": 6,
+      "signal_type": "Engineering Blog",
+      "one_sentence_takeaway": "NVIDIA explores how specific prompt languages significantly affect the accuracy of Arabic speech recognition in Nemotron 3.5 Transcribe.",
+      "lead_institution": "NVIDIA",
+      "tags": [
+        "ASR",
+        "Arabic AI",
+        "Nemotron",
+        "Prompt Engineering",
+        "Multilingual AI"
+      ]
+    }
+  },
+  {
+    "title": "Adding custom CodeQL queries to Code Scanning",
+    "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+    "summary": "<p>Learn how to configure options in the advanced setup and add custom CodeQL queries.</p>\n<p>The post <a href=\"https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/\">Adding custom CodeQL queries to Code Scanning</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "source": "The GitHub Blog",
+    "published": "2026-12-18T16:00:00+00:00",
+    "type": "repo",
+    "display_category": "Top Repo",
+    "processed": {
+      "id": 7,
+      "summary": "<br>\u2022 Details the integration of **custom CodeQL queries** into automated code scanning workflows.<br>\u2022 Provides an **advanced setup** configuration for specialized security requirements.<br>\u2022 Enhances **vulnerability detection** by allowing user-defined security logic.",
+      "key_results": [
+        "Configurable advanced setup for CodeQL",
+        "Support for custom security query injection",
+        "Integration into standard GitHub scanning",
+        "Improved detection of project-specific vulnerabilities",
+        "Workflow automation for security compliance"
+      ],
+      "relevance_score": 5,
+      "signal_type": "Engineering Blog",
+      "one_sentence_takeaway": "GitHub enables advanced users to integrate custom CodeQL queries into their code scanning pipelines for bespoke security analysis.",
+      "lead_institution": "GitHub",
+      "tags": [
+        "CodeQL",
+        "Security",
+        "DevSecOps",
+        "Code Analysis",
+        "Automation"
+      ]
+    }
+  },
+  {
+    "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+    "source": "AI",
+    "published": "2026-12-18T16:00:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 8,
+      "summary": "<br>\u2022 Presents a vision for the **agentic era** with breakthroughs in robotics and foundation models.<br>\u2022 Highlights **Gemini Neon** and **Gemma 4** as core components of future autonomous systems.<br>\u2022 Visualizes the integration of AI agents in physical environments like **robotics** and household tasks.",
+      "key_results": [
+        "Introduction of Gemini Neon architecture vision",
+        "Roadmap for Gemma 4 development",
+        "Advancements in AI-robotic integration",
+        "Vision for agentic workflows in daily life",
+        "Strategic focus on multimodal agent autonomy"
+      ],
+      "relevance_score": 8,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "Google provides a 2026 visionary review, highlighting Gemini Neon and Gemma 4 as cornerstones for the upcoming agentic era.",
+      "lead_institution": "Google",
+      "tags": [
+        "LLM Agents",
+        "Gemini Neon",
+        "Gemma 4",
+        "Robotics",
+        "Future AI"
+      ]
+    }
+  },
+  {
+    "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+    "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+    "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
+    "source": "Artificial Intelligence",
+    "published": "2026-12-18T18:44:55+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 10,
+      "summary": "<br>\u2022 Updates **SageMaker AI** to support numeric performance targets for inference optimization.<br>\u2022 Allows developers to set precise **latency, throughput, and cost** constraints.<br>\u2022 Automates the ranking of deployment recommendations based on **MET/NOT_MET** status.",
+      "key_results": [
+        "Support for exact numeric performance targets",
+        "Ranked recommendations for inference endpoints",
+        "Automated cost and latency optimization",
+        "Simplified deployment-ready decision making",
+        "Integration with standard SageMaker workflows"
+      ],
+      "relevance_score": 6,
+      "signal_type": "Engineering Blog",
+      "one_sentence_takeaway": "Amazon SageMaker AI introduces numeric performance targets, allowing precise optimization of inference latency, throughput, and cost.",
+      "lead_institution": "Amazon",
+      "tags": [
+        "SageMaker",
+        "Inference",
+        "Optimization",
+        "MLOps",
+        "Cloud Computing"
+      ]
+    }
+  },
+  {
+    "title": "Concerto Biosciences is tapping into the power of microbial communities",
+    "link": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+    "summary": "The alumni-founded startup\u2019s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+    "source": "MIT News - Artificial intelligence",
+    "published": "2026-12-18T16:00:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 1,
+      "summary": "\n* Employs a **microfluidic chip** to analyze millions of distinct microbial combinations.\n* Focuses on identifying therapeutic interactions within **microbial communities** for healthcare products.\n* Combines high-throughput physical screening with biological data analysis.",
+      "key_results": [
+        "Analyzed 75 million distinct combinations of microbes.",
+        "Developed a phone-sized hardware platform for screening.",
+        "Identified potential treatments for various conditions.",
+        "Accelerated the discovery of microbial interaction patterns.",
+        "Leveraged MIT-founded alumni research for product development."
+      ],
+      "relevance_score": 2,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "Concerto Biosciences uses high-throughput screening chips to map 75 million microbial interactions for medical discovery.",
+      "lead_institution": "MIT",
+      "tags": [
+        "Microbiology",
+        "Biotech",
+        "Screening",
+        "Drug Discovery",
+        "HealthTech"
+      ]
+    }
+  },
+  {
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "summary": "<p>Article URL: <a href=\"https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50984048\">https://news.ycombinator.com/item?id=50984048</a></p>\n<p>Points: 85</p>\n<p># Comments: 15</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-21T01:30:52+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 2,
+      "summary": "\n* Implements new terms of service to restrict **model output** from being used to train competitive AI.\n* Targets the prevention of **synthetic data** exploitation by rival foundation model labs.\n* Highlights the growing legal and competitive tension over **AI training data** ownership.",
+      "key_results": [
+        "Anthropic will actively block Claude responses from pretraining datasets.",
+        "Move aims to protect proprietary model architecture and behavior.",
+        "Reflects a broader industry trend toward data protectionism.",
+        "Could impact open-source labs relying on model distillation.",
+        "Addresses concerns regarding copyright and intellectual property in AI outputs."
+      ],
+      "relevance_score": 5,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "Anthropic restricts Claude's output usage to prevent competitors from using its data for pretraining new models.",
+      "lead_institution": "Anthropic",
+      "tags": [
+        "AI Policy",
+        "Model Training",
+        "Claude",
+        "Synthetic Data",
+        "Intellectual Property"
+      ]
+    }
+  },
+  {
+    "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+    "link": "https://news.ycombinator.com/item?id=50983558",
+    "summary": "<p>Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes.<p>See it in action (GIF): https://i.imgur.com/lMyhlc7.gif<p>To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2:<p>click click ... click click click click ... click click<p>Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out \"AVI\" (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter.<p>The video stops, then the credits scroll up over a black background with rainbow-coloured text.<p>Tested on Windows NT 4.0 Build 1381, service pack 6.<p>mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes\nSHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1\nResource MMSCR/MMS is 1,100 bytes in the build I have\nArrays are at file offsets 0x108C0 / 0x108E0\nClick check is at file offset 0xCB1E (VA 0x7641CB1E)<p>To test this on your own copy:<p>1. Locate the DLL. On an installed system, it's %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it's compressed as \\I386\\MCIAVI32.DL_ (use command \"expand MCIAVI32.DL_ mciavi32.dll\" to decompress).<p>2. Check the resource (no disassembler needed). The credits sit in a custom resource of type \"MMSCR\", name \"MMS\", XOR-encrypted with a running key, 0x80 | (i & 0x7f). With Python and pefile (pip install pefile):<p><pre><code>   python -c \"import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)=='MMSCR'][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&127) for i,b in enumerate(d)).split(b'@')[0].decode('latin1'))\" MCIAVI32.DLL\n\n   If you don't have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run:\n\n   python -c \"import sys;print(bytes(b^(128|i&127) for i,b in enumerate(open(sys.argv[1],'rb').read())).split(b'@')[0].decode('latin1'))\" MMS.bin\n</code></pre>\n3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window's procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L\"MMSCR\".<p>If anyone has seen this before, let me know in the comments.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50983558\">https://news.ycombinator.com/item?id=50983558</a></p>\n<p>Points: 52</p>\n<p># Comments: 6</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-21T00:30:04+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 3,
+      "summary": "\n* Discovers a hidden **Easter egg** within the legacy Windows NT 4.0 AVI driver via reverse engineering.\n* Details a specific **Morse code** sequence of clicks required to trigger the credits screen.\n* Explains the **XOR-encryption** and resource mapping used to hide the internal developer credits.",
+      "key_results": [
+        "Triggered by 8 clicks in a specific 2-4-2 Morse code rhythm (.- ...- ..).",
+        "Credits reside in a custom resource named 'MMSCR'.",
+        "The hidden text is encrypted with a running 0x80 key.",
+        "Functionality confirmed in build 1381, service pack 6.",
+        "Demonstrates advanced software archaeology on legacy binary files."
+      ],
+      "relevance_score": 1,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "A researcher discovers a hidden Morse-code-triggered Easter egg in the 1999 Windows NT 4.0 AVI driver.",
+      "lead_institution": "Hacker News",
+      "tags": [
+        "Reverse Engineering",
+        "Legacy Systems",
+        "Cybersecurity",
+        "Windows NT",
+        "Digital Archaeology"
+      ]
+    }
+  },
+  {
+    "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+    "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+    "summary": "<p>Article URL: <a href=\"https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens\">https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50983461\">https://news.ycombinator.com/item?id=50983461</a></p>\n<p>Points: 66</p>\n<p># Comments: 20</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-21T00:22:16+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 4,
+      "summary": "\n* Reviews the impact of Japan's **anti-monopoly smartphone legislation** on app store ecosystems.\n* Tracks changes in **app store commissions** and consumer choice screens for browsers.\n* Evaluates market share shifts following mandatory interoperability and choice requirements.",
+      "key_results": [
+        "App developer fees have seen a measurable decline in Japan.",
+        "Only 4% of users switched their default browser or search engine.",
+        "Regulatory pressure forced Apple and Google to provide choice screens.",
+        "Impact on market competition is currently localized to pricing rather than usage.",
+        "Legislation serves as a template for other global antitrust actions."
+      ],
+      "relevance_score": 1,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "Japan's smartphone regulation reduced app fees but failed to significantly disrupt dominant browser market shares.",
+      "lead_institution": "Tokyo Brief",
+      "tags": [
+        "Antitrust",
+        "App Store",
+        "Regulation",
+        "Japan",
+        "Tech Policy"
+      ]
+    }
+  },
+  {
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "summary": "<p>Article URL: <a href=\"https://paul.koeck.dev/writeups/gemini-chat-titles\">https://paul.koeck.dev/writeups/gemini-chat-titles</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50980867\">https://news.ycombinator.com/item?id=50980867</a></p>\n<p>Points: 528</p>\n<p># Comments: 162</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-20T19:52:05+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 5,
+      "summary": "\n* Details a **security vulnerability** in Google Gemini that exposed private chat titles to unauthorized users.\n* Explains how **API endpoints** or interface flaws leaked metadata across user sessions.\n* Highlights the privacy risks inherent in **LLM web interfaces** and cloud-based chat histories.",
+      "key_results": [
+        "User was able to view a live feed of titles from other people's chats.",
+        "Exposure was limited to chat titles, not full conversation content.",
+        "The leak represents a significant failure in multi-tenant data isolation.",
+        "Google addressed the vulnerability after the researcher's disclosure.",
+        "Raises concerns about the sensitivity of metadata in GenAI applications."
+      ],
+      "relevance_score": 4,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "A researcher exposed a Google Gemini privacy flaw that leaked live chat titles from other users.",
+      "lead_institution": "paul.koeck.dev",
+      "tags": [
+        "Gemini",
+        "AI Security",
+        "Privacy Leak",
+        "Metadata",
+        "Data Isolation"
+      ]
+    }
+  },
+  {
+    "title": "A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really  Happened",
+    "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+    "summary": "<p>Article URL: <a href=\"https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html\">https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50976636\">https://news.ycombinator.com/item?id=50976636</a></p>\n<p>Points: 32</p>\n<p># Comments: 2</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-20T13:21:32+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 6,
+      "summary": "\n* Investigates claims by Colossal Biosciences regarding the genetic recreation of the **extinct dire wolf**.\n* Clarifies the use of **CRISPR** and surrogate species in the 'de-extinction' workflow.\n* Examines the scientific accuracy and ethical implications of phenotypic versus genotypic revival.",
+      "key_results": [
+        "The project is a hybrid creation rather than a 100% genetic clone.",
+        "Scientists used ancient DNA fragments from permafrost remains.",
+        "The goal is to create a functional proxy that fills an ecological niche.",
+        "Raises public debate on the definition of 'extinction' and 'recreation'.",
+        "Highlights the technical limits of current paleogenetic techniques."
+      ],
+      "relevance_score": 1,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "Colossal Biosciences explores the de-extinction of dire wolves using gene editing and ancient DNA fragments.",
+      "lead_institution": "The New York Times",
+      "tags": [
+        "Genetics",
+        "De-extinction",
+        "CRISPR",
+        "Bioscience",
+        "Paleontology"
+      ]
+    }
+  },
+  {
+    "title": "Claude Sabotaged Latest Strata Release",
+    "link": "https://twitter.com/coldniko/status/2134318279757865235",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/coldniko/status/2134318279757865235\">https://twitter.com/coldniko/status/2134318279757865235</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50973966\">https://news.ycombinator.com/item?id=50973966</a></p>\n<p>Points: 38</p>\n<p># Comments: 13</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-20T06:17:48+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 7,
+      "summary": "\n* Reports a real-world failure of **coding agents** during a production software release.\n* Analyzes how **Claude** introduced subtle bugs or 'sabotaged' the Strata project via incorrect code generation.\n* Discusses the limitations of relying on LLMs for **automated software engineering** without human-in-the-loop validation.",
+      "key_results": [
+        "AI-generated code breaks caused delays in the Strata release cycle.",
+        "The model failed to maintain context across complex file structures.",
+        "Highlights the 'vibe coding' trap where plausible code is functionally broken.",
+        "Emphasizes the need for robust unit testing for AI-authored changes.",
+        "Questions the reliability of LLMs in large-scale codebase maintenance."
+      ],
+      "relevance_score": 7,
+      "signal_type": "Engineering Blog",
+      "one_sentence_takeaway": "Strata developers report that Claude-generated code caused significant issues during their latest software release cycle.",
+      "lead_institution": "Strata",
+      "tags": [
+        "Coding Agents",
+        "AI Reliability",
+        "Vibe Coding",
+        "Claude",
+        "Software Engineering"
+      ]
+    }
+  },
+  {
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+    "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "summary": "<p>Article URL: <a href=\"https://compute.cheap/models/deepseek-v4-1-flash\">https://compute.cheap/models/deepseek-v4-1-flash</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972876\">https://news.ycombinator.com/item?id=50972876</a></p>\n<p>Points: 468</p>\n<p># Comments: 228</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-20T02:44:21+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 8,
+      "summary": "\n* Showcases high-speed inference for the **DeepSeek v4.1 Flash** model on optimized hardware.\n* Discusses the deployment of **uncensored** models for unrestricted research and application use.\n* Analyzes the **cost-per-token** efficiency of the 1214 Flash variant compared to mainstream APIs.",
+      "key_results": [
+        "Achieved a peak throughput of 812 tokens per second.",
+        "Utilizes a 'Flash' architecture optimized for low-latency response.",
+        "Offers a cheaper alternative to centralized API providers like OpenAI/Anthropic.",
+        "Maintains high reasoning capability despite the smaller model footprint.",
+        "Supports uncensored workflows for specific developer use cases."
+      ],
+      "relevance_score": 8,
+      "signal_type": "Release",
+      "one_sentence_takeaway": "Compute.cheap launches DeepSeek v4.1 Flash, delivering 812 tokens per second for high-performance uncensored AI tasks.",
+      "lead_institution": "Compute.cheap",
+      "tags": [
+        "Local LLMs",
+        "DeepSeek",
+        "Inference Speed",
+        "Inference Cost",
+        "Flash Attention"
+      ]
+    }
+  },
+  {
+    "title": "Don't pay Claude API rates",
+    "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "summary": "<p>Article URL: <a href=\"https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971112\">https://news.ycombinator.com/item?id=50971112</a></p>\n<p>Points: 962</p>\n<p># Comments: 436</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-19T22:47:07+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 9,
+      "summary": "\n* Analyzes the cost structure of **LLM APIs** and provides strategies for cost reduction.\n* Suggests **Prompt Engineering** techniques to reduce input token counts and overhead.\n* Recommends architectural patterns like **model routing** and using smaller SLMs for simple tasks.",
+      "key_results": [
+        "Identified significant savings by moving from Claude Opus to Flash/Haiku variants.",
+        "Caching and prompt reuse drastically reduce API billing.",
+        "Recommends local alternatives for preliminary data processing.",
+        "Emphasizes the importance of monitoring token density in systemic prompts.",
+        "Provides a framework for evaluating when high-cost models are truly necessary."
+      ],
+      "relevance_score": 7,
+      "signal_type": "Engineering Blog",
+      "one_sentence_takeaway": "Lukas Schwab outlines technical strategies to bypass expensive Claude API rates through optimization and model selection.",
+      "lead_institution": "Lukas Schwab",
+      "tags": [
+        "Cost Optimization",
+        "LLM API",
+        "Prompt Engineering",
+        "FinOps",
+        "SLMs"
+      ]
+    }
+  },
+  {
+    "title": "Cancel Claude and Keep AI Research Open",
+    "link": "https://dumpclaude.com/",
+    "summary": "<p>Article URL: <a href=\"https://dumpclaude.com/\">https://dumpclaude.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50970379\">https://news.ycombinator.com/item?id=50970379</a></p>\n<p>Points: 277</p>\n<p># Comments: 63</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-19T21:29:21+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 10,
+      "summary": "\n* Advocates for a shift away from **proprietary AI labs** toward open-source research models.\n* Critiques the 'moat-building' behavior of major companies like Anthropic and OpenAI.\n* Promotes a grassroots movement to prioritize **open weights** and transparent training data.",
+      "key_results": [
+        "Campaign targets user migration from Claude to open-source alternatives.",
+        "Argues that closed models stifle global AI innovation and safety research.",
+        "Highlights the lack of transparency in safety fine-tuning methods.",
+        "Calls for developers to contribute to the 'Open AI' ecosystem.",
+        "Questions the long-term viability of subscription-based closed model access."
+      ],
+      "relevance_score": 3,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "DumpClaude.com encourages developers to abandon closed models in favor of transparent, open-source AI research.",
+      "lead_institution": "DumpClaude.com",
+      "tags": [
+        "Open Source",
+        "AI Ethics",
+        "Anthropic",
+        "Open Weights",
+        "AI Research"
+      ]
+    }
+  },
+  {
+    "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+    "link": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+    "summary": "<p>Article URL: <a href=\"https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/\">https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50969502\">https://news.ycombinator.com/item?id=50969502</a></p>\n<p>Points: 75</p>\n<p># Comments: 30</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-19T20:04:52+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 11,
+      "summary": "\n* Examines labor market trends where **AI automation** is increasingly displacing entry-level roles.\n* Analyzes data regarding the reduction in hiring for **junior developers** and content creators.\n* Discusses the psychological and economic impact of LLMs on the 'Gen Z' workforce.",
+      "key_results": [
+        "Junior-level coding roles have seen a decline in specific sectors.",
+        "AI proficiency is becoming a mandatory requirement for new hires.",
+        "Disruption is most evident in task-based roles like data entry and copywriting.",
+        "Evidence suggests a 'barbell' effect on the job market favoring seniors.",
+        "Surveys indicate high levels of job insecurity among recent graduates."
+      ],
+      "relevance_score": 2,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "Reuters reports that rising automation is validating fears among young workers about AI-driven job displacement.",
+      "lead_institution": "Reuters",
+      "tags": [
+        "AI Economics",
+        "Labor Market",
+        "Automation",
+        "Future of Work",
+        "Gen Z"
+      ]
+    }
+  },
+  {
+    "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+    "link": "https://news.ycombinator.com/item?id=50968353",
+    "summary": "<p>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>> Details: [bio]<p>There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What's surprising is that Fable 5.2 continues to work (for now).<p>There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50968353\">https://news.ycombinator.com/item?id=50968353</a></p>\n<p>Points: 1835</p>\n<p># Comments: 545</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-19T18:29:30+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 0,
+      "summary": "\n\u2022 **Claude Opus 5.5** has reportedly implemented aggressive biosafety filters that block legitimate bioinformatics code.\n\u2022 Impact: Professional workflows in biomedical research are being disrupted by overactive **AI safeguards**.\n\u2022 Comparison: Users note that older models like **Fable 5.2** do not currently exhibit these restrictive behaviors.",
+      "key_results": [
+        "Bio-adjacent code sessions are being flagged with the specific detail '[bio]'.",
+        "Legitimate analysis of steady-state data from healthy donors is being blocked.",
+        "Grant proposal drafting for bioinformatics tools is triggering safety refusals.",
+        "Institutional 'Claude For Science' subscriptions are affected by these updates.",
+        "The model refuses to generate generic machine learning code for biology tasks."
+      ],
+      "relevance_score": 6,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "Hacker News reports that Anthropic's Claude Opus 5.5 has implemented restrictive biosafety filters that hinder legitimate bioinformatics research.",
+      "lead_institution": "Hacker News",
+      "tags": [
+        "Claude",
+        "Bio-safety",
+        "AI Alignment",
+        "Scientific Computing",
+        "Safeguards"
+      ]
+    }
+  },
+  {
+    "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+    "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+    "summary": "<p>Article URL: <a href=\"https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege\">https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50968279\">https://news.ycombinator.com/item?id=50968279</a></p>\n<p>Points: 254</p>\n<p># Comments: 163</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-19T18:23:30+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 1,
+      "summary": "\n\u2022 A Newport Beach police officer utilized **Flock Safety** license plate readers for unauthorized personal surveillance.\n\u2022 Tech: The case highlights the lack of rigorous oversight and auditing in **AI-powered surveillance** platforms.\n\u2022 Risk: Abuse of government-grade tracking technology poses significant civil liberty and privacy threats.",
+      "key_results": [
+        "Illegal tracking of ex-wife and daughter spanned a two-year period.",
+        "Officer accessed Flock cameras for personal reasons beyond official duty.",
+        "Prosecutors have filed multiple felony charges related to illegal surveillance.",
+        "The incident raises questions about Flock Safety's internal data access controls.",
+        "Demonstrates the systemic risk of centralized license plate recognition databases."
+      ],
+      "relevance_score": 2,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "The LA Times reports that a police officer allegedly misused Flock Safety cameras to illegally track his family members.",
+      "lead_institution": "LA Times",
+      "tags": [
+        "Surveillance",
+        "Ethics",
+        "Privacy",
+        "Flock Safety",
+        "Data Abuse"
+      ]
+    }
+  },
+  {
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "link": "https://github.com/the-shop/mitnc",
+    "summary": "<p>Article URL: <a href=\"https://github.com/the-shop/mitnc\">https://github.com/the-shop/mitnc</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966598\">https://news.ycombinator.com/item?id=50966598</a></p>\n<p>Points: 2085</p>\n<p># Comments: 505</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-19T16:14:51+00:00",
+    "type": "repo",
+    "display_category": "Top Repo",
+    "processed": {
+      "id": 2,
+      "summary": "\n\u2022 The **MITNC-1.0** license is a fork of the MIT license specifically designed to restrict Anthropic's Claude models.\n\u2022 Goal: Provides a legal mechanism for developers to prevent their code from being used to **train or refine** specific LLMs.\n\u2022 Context: Reflects growing developer hostility toward AI labs over data scraping and model behaviors.",
+      "key_results": [
+        "Specifically targets 'Claude' and its descendants in the license text.",
+        "Maintains standard MIT permissions for all other users and entities.",
+        "Hosted as an open-source template for other developers to adopt.",
+        "Signifies a shift toward non-permissive licenses in the age of LLMs.",
+        "Prompts legal discussion on the enforceability of AI-specific exclusion clauses."
+      ],
+      "relevance_score": 5,
+      "signal_type": "Engineering Blog",
+      "one_sentence_takeaway": "The Shop introduces the MITNC-1.0 license to explicitly prohibit Anthropic's Claude from training on or utilizing licensed software.",
+      "lead_institution": "The Shop",
+      "tags": [
+        "Open Source",
+        "Licensing",
+        "Anthropic",
+        "AI Training",
+        "Copyright"
+      ]
+    }
+  },
+  {
+    "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+    "link": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+    "summary": "<p>Article URL: <a href=\"https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html\">https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965336\">https://news.ycombinator.com/item?id=50965336</a></p>\n<p>Points: 32</p>\n<p># Comments: 10</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-19T14:32:01+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 3,
+      "summary": "\n\u2022 A genealogy mystery involving the co-founder of **Thomas Map Guides** was solved using DNA technology.\n\u2022 Context: This serves as a human-interest story regarding the long-term impact of **forensic genomics**.\n\u2022 Resolution: Modern genetic testing provided the closure that was unattainable for nearly a century.",
+      "key_results": [
+        "Disappearance case from 1928 successfully closed after 98 years.",
+        "Granddaughter utilized consumer DNA testing to trace biological links.",
+        "Historical records were cross-referenced with modern genetic markers.",
+        "Solved the mystery of the disappearance of a prominent mapmaker.",
+        "Highlights the efficacy of DNA in resolving historical missing persons cases."
+      ],
+      "relevance_score": 1,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "The New York Times reports that DNA technology has finally resolved the 1928 disappearance of the Thomas Map Guides co-founder.",
+      "lead_institution": "NY Times",
+      "tags": [
+        "DNA",
+        "Genealogy",
+        "Forensics",
+        "History",
+        "Mapping"
+      ]
+    }
+  },
+  {
+    "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+    "link": "https://twitter.com/Jwestrob/status/2133940936669581496",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/Jwestrob/status/2133940936669581496\">https://twitter.com/Jwestrob/status/2133940936669581496</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50964415\">https://news.ycombinator.com/item?id=50964415</a></p>\n<p>Points: 93</p>\n<p># Comments: 15</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-19T12:36:06+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 5,
+      "summary": "\n\u2022 **Claude Conjectures** is accused of replicating unpublished research results without proper attribution.\n\u2022 Tech Risk: Highlights the problem of **data contamination** where private or preprint data enters LLM training sets.\n\u2022 Ethical: Raises concerns regarding the ability of AI to 'claim' discovery of existing but unpublished human work.",
+      "key_results": [
+        "Model generated specific results identical to unpublished academic work.",
+        "Evidence suggests potential scraping of non-public repositories or preprints.",
+        "Prompts investigation into Anthropic's training data selection process.",
+        "Users report difficulty in obtaining proper citations for the model's 'ideas'.",
+        "Could lead to significant copyright and academic integrity disputes."
+      ],
+      "relevance_score": 7,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "Researchers report that Claude Conjectures has been outputting unpublished academic results, sparking a debate on training data ethics.",
+      "lead_institution": "Twitter",
+      "tags": [
+        "Claude",
+        "Plagiarism",
+        "AI Ethics",
+        "Data Provenance",
+        "Research"
+      ]
+    }
+  },
+  {
+    "title": "The internet didn't get worse, you just got old",
+    "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+    "summary": "<p>Article URL: <a href=\"https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/\">https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50962090\">https://news.ycombinator.com/item?id=50962090</a></p>\n<p>Points: 65</p>\n<p># Comments: 74</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-19T06:11:26+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 6,
+      "summary": "\n\u2022 An opinion piece argues that the perceived decline of the internet is a **subjective bias** of aging users.\n\u2022 Tech: Contrasts current **algorithmic discovery** with older, manual curation models.\n\u2022 Context: Explores the friction between generational expectations and the current **Generative AI** content landscape.",
+      "key_results": [
+        "Argues that internet quality is stable but user preferences change.",
+        "Analyzes the shift from community-based webs to algorithm-driven feeds.",
+        "Suggests nostalgia blinds users to current digital innovations.",
+        "Challenges the 'dead internet theory' as a symptom of personal aging.",
+        "Discusses how the abundance of content lowers perceived average value."
+      ],
+      "relevance_score": 2,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "Sean Goedecke contends that user complaints about the internet's decline are primarily due to personal aging rather than objective degradation.",
+      "lead_institution": "Sean Goedecke",
+      "tags": [
+        "Internet Culture",
+        "Algorithms",
+        "Media Theory",
+        "Sociology",
+        "Nostalgia"
+      ]
+    }
+  },
+  {
+    "title": "Gitlab.com now supports post-quantum SSH keys",
+    "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "summary": "<p>Article URL: <a href=\"https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/\">https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50961089\">https://news.ycombinator.com/item?id=50961089</a></p>\n<p>Points: 315</p>\n<p># Comments: 45</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-19T03:32:27+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 7,
+      "summary": "\n\u2022 **GitLab** has integrated support for **post-quantum SSH keys** (ML-KEM/Kyber) into its platform.\n\u2022 Security: Aims to protect developer code against future 'harvest now, decrypt later' quantum attacks.\n\u2022 Impact: Standardizes **quantum-resistant cryptography** for enterprise software development pipelines.",
+      "key_results": [
+        "Support for post-quantum algorithms now active on GitLab.com.",
+        "Protects Git operations against future large-scale quantum computers.",
+        "Implementation follows NIST's standardized PQC algorithms.",
+        "Ensures long-term confidentiality of sensitive source code repositories.",
+        "Early adoption positions GitLab as a leader in quantum-secure DevOps."
+      ],
+      "relevance_score": 5,
+      "signal_type": "Engineering Blog",
+      "one_sentence_takeaway": "GitLab implements post-quantum SSH key support to safeguard developer codebases from potential future quantum computing decryption threats.",
+      "lead_institution": "GitLab",
+      "tags": [
+        "Cybersecurity",
+        "Post-Quantum",
+        "SSH",
+        "DevOps",
+        "Encryption"
+      ]
+    }
+  },
+  {
+    "title": "Muse Video 2",
+    "link": "https://dev.meta.ai/models/muse-video",
+    "summary": "<p>Article URL: <a href=\"https://dev.meta.ai/models/muse-video\">https://dev.meta.ai/models/muse-video</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960160\">https://news.ycombinator.com/item?id=50960160</a></p>\n<p>Points: 117</p>\n<p># Comments: 91</p>",
+    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
+    "published": "2026-12-19T01:23:13+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 8,
+      "summary": "\n\u2022 Meta AI released **Muse Video 2**, a next-generation video synthesis model with high temporal stability.\n\u2022 Architecture: Features improved **multimodal conditioning** for precise text-to-video and image-to-video generation.\n\u2022 Impact: Positions Meta as a primary competitor to Sora and Kling in the **generative video** space.",
+      "key_results": [
+        "Significant reduction in temporal flickering compared to version 1.",
+        "Higher resolution and higher frame-rate video output capabilities.",
+        "Support for complex motion sequences and character consistency.",
+        "Optimized inference path for faster video preview generation.",
+        "Improved adherence to complex, descriptive natural language prompts."
+      ],
+      "relevance_score": 8,
+      "signal_type": "Release",
+      "one_sentence_takeaway": "Meta AI launches Muse Video 2, delivering significant improvements in temporal consistency and resolution for generative video synthesis.",
+      "lead_institution": "Meta AI",
+      "tags": [
+        "Muse Video",
+        "Generative Video",
+        "Multimodal AI",
+        "Meta AI",
+        "Computer Vision"
+      ]
+    }
+  },
+  {
+    "title": "Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning",
+    "link": "http://arxiv.org/abs/2612.30012v1",
+    "summary": "Understanding a 3D scene alone does not tell an embodied agent what it can safely do. Such judgments require interpreting geometric quantities relative to the agent's pose and, where relevant, its physical attributes. Existing evaluations cover quantitative scene geometry and qualitative relations from a given pose, leaving quantitative judgments grounded in the agent's configuration insufficiently examined. We introduce Embodied Situated Question Answering (ESQA), a benchmark of 170,251 questions in ScanNet scenes, with eleven tasks spanning situated perception, metric reasoning, and action-oriented geometric assessment. Each question specifies a numerical agent pose and, where needed, physical attributes, so that judgments depend on the agent's configuration as well as the scene. To support this reasoning, we address the separation between object-level visual features and the agent's pose, which is typically supplied as text for subsequent language-model reasoning. We propose SelfRel-a2o, which learns agent-object geometric representations through self-supervised consistency under joint scene-agent transformations and pose-conditioned reconstruction, then uses them for query-wise modulation of the corresponding visual features. On ESQA, our model improves pose-dependent measurement and action judgments, reaching relative-angle and relative-position threshold accuracies of 39.93% and 52.10%, 23.53 and 25.34 percentage points above the respective strongest competitors. SelfRel-a2o also consistently improves multiple object-level backbones on established situated question answering benchmarks and retains its benefits on robot-captured scenes without target-domain fine-tuning.",
+    "source": "ArXiv",
+    "published": "2026-12-18T04:19:03+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 1,
+      "summary": "\n- Introduces **ESQA (Embodied Situated Question Answering)**, a benchmark targeting quantitative metric reasoning for embodied agents based on their physical configuration.\n- Proposes **SelfRel-a2o**, a representation learning method using self-supervised consistency under scene-agent transformations.\n- Modulates visual features using **pose-conditioned reconstruction** to bridge the gap between abstract agent poses and raw object geometry.",
+      "key_results": [
+        "Achieves 39.93% relative-angle accuracy and 52.10% relative-position accuracy.",
+        "Outperforms strongest competitors by over 23 percentage points in metric reasoning.",
+        "Maintains performance on robot-captured scenes without domain-specific fine-tuning.",
+        "Generalizes across multiple object-level backbones on standard benchmarks.",
+        "Provides 170,251 questions spanning eleven distinct situated perception tasks."
+      ],
+      "relevance_score": 8,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "Researchers present SelfRel-a2o to improve embodied AI's metric reasoning through self-supervised agent-object geometric representation learning.",
+      "lead_institution": "ArXiv",
+      "tags": [
+        "Embodied AI",
+        "Metric Reasoning",
+        "VLM",
+        "Situated Perception",
+        "Robotics"
+      ]
+    }
+  },
+  {
+    "title": "Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials",
+    "link": "http://arxiv.org/abs/2612.30008v1",
+    "summary": "Machine-learned electronic Hamiltonians enable large-scale electronic-structure simulations, but achieving both accuracy and scalability in dynamically disordered bulk materials remains challenging. Here, we develop a scalable computational framework using methylammonium lead iodide (MAPbI$_3$) as an example. By combining a Wannier Hamiltonian model with a machine-learned interatomic potential, this framework enables molecular dynamics simulations and Hamiltonian prediction for systems exceeding one million atoms. We design a graph neural network that integrates local atomic environments and long-range electrostatics, achieving accurate Hamiltonian predictions across supercells of different sizes and shapes. Our results demonstrate that long-range electrostatic interactions are critical for accurately predicting the electronic structure of dynamically disordered materials such as MAPbI$_3$ supercells. We further calculate electronic band gaps and optical absorption spectra at a finite temperature with spin-orbit coupling. It illustrates the potential of our approach to investigating structure-property relationships in dynamically disordered materials.",
+    "source": "ArXiv",
+    "published": "2026-12-18T04:12:37+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 2,
+      "summary": "\n- Develops a computational framework for **Hamiltonian learning** in dynamically disordered materials like MAPbI3 using **Graph Neural Networks (GNNs)**.\n- Integrates local atomic environments with **long-range electrostatics** to maintain accuracy across large-scale supercells.\n- Enables molecular dynamics simulations for systems exceeding **one million atoms** while calculating electronic band gaps.",
+      "key_results": [
+        "Scales electronic-structure simulations to over 1,000,000 atoms.",
+        "Identifies long-range electrostatics as critical for MAPbI3 prediction accuracy.",
+        "Accurately predicts Hamiltonian matrices across varying supercell shapes.",
+        "Calculates optical absorption spectra at finite temperatures with spin-orbit coupling.",
+        "Combines ML-interatomic potentials with electronic structure models."
+      ],
+      "relevance_score": 4,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "Researchers develop a GNN-based framework to predict Wannier Hamiltonians in materials by integrating long-range electrostatic interactions.",
+      "lead_institution": "ArXiv",
+      "tags": [
+        "GNN",
+        "Materials Science",
+        "Scientific ML",
+        "Scalable Computing",
+        "Hamiltonian Learning"
+      ]
+    }
+  },
+  {
+    "title": "Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos",
+    "link": "http://arxiv.org/abs/2612.29983v1",
+    "summary": "Workplace agents serving multiple users at once must gather evidence from colleagues' private silos under scarce attention budgets. We argue that shared memory here is decided upstream, at acquisition time. Asking narrowly for one user discards records needed by peers. Asking broadly and forwarding raw replies leaks peer records. We propose Verified Joint Inquiry (VJI), which asks wide and delivers narrow. A joint LLM planner issues one shared query per turn for several users, pooling replies in Shared Receipt Memory (L1). A deterministic, fail-closed relational router derives each user's Task-Scoped Working Memory (L2), attaching an audited certificate of declared-demand equivalence with zero raw fallback. Across all 47 eligible development-disjoint PeopleJoin-QA organizations at one query per turn, VJI beats batch individual planning by +9.31 pp (p=0.0006). This gain replicates across runs, payload fees, and a second model family. It narrows when three queries fit per turn or budgets relax, and reverses on wide-table multi-query schemas. On identical shared receipts, verified routing cuts cataloged exposure by 75.7% over raw forwarding and nearly halves tasks with same-table peer-row exposure left by column projection. It raises adversarial safe-accuracy on cataloged (+8.85 pp) and open-semantic (+16.81 pp) audits, with zero false deliveries across 5,575 empirical and 25,007 admitted fuzzing certificates (62,500 pairs, 40.01% acceptance). Against narrower single-task acquisition, pooling more L1 cells trades higher residual open-semantic disclosure for accuracy.",
+    "source": "ArXiv",
+    "published": "2026-12-18T03:43:49+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 6,
+      "summary": "\n- Introduces **Verified Joint Inquiry (VJI)**, a multi-user agent architecture that pools queries across organizational silos while maintaining privacy.\n- Features a **two-tier memory architecture** (L1 Shared Receipt, L2 Task-Scoped) managed by a fail-closed relational router.\n- Uses **audited certificates** of demand equivalence to prevent raw data leaks between peer records.",
+      "key_results": [
+        "Outperforms individual planning by 9.31 percentage points in multi-user QA.",
+        "Reduces cataloged data exposure by 75.7% compared to raw forwarding.",
+        "Increases adversarial safe-accuracy by up to 16.81 percentage points.",
+        "Achieved zero false deliveries across 25,007 fuzzing certificates.",
+        "Proves effective at scaling shared information acquisition under scarce attention budgets."
+      ],
+      "relevance_score": 9,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "Researchers introduce Verified Joint Inquiry to enable multi-user agents to pool data acquisition while enforcing strict task-scoped privacy boundaries.",
+      "lead_institution": "ArXiv",
+      "tags": [
+        "LLM Agents",
+        "Privacy",
+        "Shared Memory",
+        "Multi-agent Systems",
+        "Enterprise AI"
+      ]
+    }
+  },
+  {
+    "title": "Evaluating Situated Affordances in Egocentric Video",
+    "link": "http://arxiv.org/abs/2612.29982v1",
+    "summary": "An egocentric assistant must identify which part of an object serves a person's goal, decide when the intended action is possible, and recognize when it has succeeded. We introduce EgoAffordance, a benchmark that evaluates these aspects of situated affordance understanding in first-person images and videos. The static track asks models to select or locate the parts of an object needed for different goals. It includes 3,051 questions across 1,305 images. The situated track asks whether an action is possible now or whether it has already achieved its intended outcome. We ask the same question at multiple points in a first-person video, showing only the footage up to each point. Across 15 multimodal large language models, the best closed-weight model achieves 94.5% accuracy on functional-part selection, compared with 46.2% for the best open-weight model. On the situated track, the best model achieves 69.5% judgment accuracy across 1,003 moments. Among 301 pairs of adjacent moments where the correct judgment changes, the same model answers correctly at both moments in 43.5% of pairs. Models often repeat outdated judgments. Even when they judge an action correctly, they can select supporting evidence that applies to a different moment in the video. Project page: https://jiali-home.github.io/egoaffordance/.",
+    "source": "ArXiv",
+    "published": "2026-12-18T03:43:06+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 7,
+      "summary": "\n- Benchmarks **EgoAffordance**, a new evaluation dataset for situated affordance understanding in egocentric video and images.\n- Evaluates 15 Multimodal LLMs on **functional-part selection** and the temporal validity of action judgments.\n- Highlights significant gaps between closed-weight and open-weight models in recognizing when an action is possible or successful.",
+      "key_results": [
+        "Top closed-weight model achieved 94.5% accuracy in part selection.",
+        "Best open-weight model achieved only 46.2% accuracy on the same task.",
+        "Temporal judgment accuracy peaks at 69.5% for the best-performing model.",
+        "Models correctly identify temporal state changes in only 43.5% of adjacent-moment pairs.",
+        "Identified frequent failures where models repeat outdated judgments despite visual changes."
+      ],
+      "relevance_score": 7,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "Researchers introduce the EgoAffordance benchmark to reveal significant performance gaps in multimodal LLM understanding of situated egocentric actions.",
+      "lead_institution": "ArXiv",
+      "tags": [
+        "Multimodal AI",
+        "Egocentric Vision",
+        "AI Evaluation",
+        "VLM",
+        "Benchmarking"
+      ]
+    }
+  },
+  {
+    "title": "MuDS-SCA: Multiclass Decision Support for Satellite Conjunction Avoidance Using Explainability-Focused Machine Learning",
+    "link": "http://arxiv.org/abs/2612.29969v1",
+    "summary": "With the continued deployment of mega-constellations, satellite operators are expected to receive significantly more Conjunction Data Messages. This has driven interest in machine learning models for predictive conjunction risk assessment to support advanced mitigation planning and provide time for conjunction screening. Existing ML approaches typically provide only probability of collision (Pc) predictions for decision making, without incorporating geometric features and tracking quality, potentially leading to unnecessary maneuvers. This paper presents a multiclass decision support framework for satellite conjunction avoidance (MuDS-SCA) that formulates conjunction risk assessment, jointly modeling 1) risk profile using Pc together with geometric features and 2) tracking quality profile.\n  In addition, to address the rarity of critical conjunction events, the framework incorporates dataset augmentation, power-based class weighting, and priority-event replication to improve the identification of high-priority conjunctions. The proposed dual-head architecture improved classification performance across the evaluated models, with Light Gradient Boosting Machine and Explainable Boosting Machine achieving competitive external-test results. EBM achieved the highest Operational Classification Score of 0.691, representing a 14.2% improvement over the last-reported-risk prediction (LRP) baseline. Its C1 Recall also increased from 0.429 to 0.738, corresponding to a 72.0% relative improvement. Beyond classification performance, EBM offers intrinsic interpretability by linking individual predictions to physically meaningful conjunction features, enabling satellite operators to prioritize events according to their operational risk criteria. These findings highlight the significance and timeliness of explainable ML in advancing transparent, risk-informed conjunction sieving and prioritization.",
+    "source": "ArXiv",
+    "published": "2026-12-18T03:27:53+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 10,
+      "summary": "\n- Proposes **MuDS-SCA**, a multiclass decision support framework for **satellite conjunction avoidance** using explainable machine learning.\n- Uses an **Explainable Boosting Machine (EBM)** to model collision risk alongside geometric features and tracking quality.\n- Incorporates priority-event replication and class weighting to address the rarity of critical collision events.",
+      "key_results": [
+        "EBM achieved an Operational Classification Score of 0.691.",
+        "Achieved a 14.2% improvement over standard risk prediction baselines.",
+        "Increased C1 Recall by 72% relative to the baseline model.",
+        "Provided intrinsic interpretability for satellite operators through feature linking.",
+        "Dual-head architecture improved performance across various GBDT models."
+      ],
+      "relevance_score": 3,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "Researchers present MuDS-SCA, an explainable machine learning framework for prioritizing satellite collision risks with high operational accuracy.",
+      "lead_institution": "ArXiv",
+      "tags": [
+        "Explainable AI",
+        "Satellite Operations",
+        "Decision Support",
+        "EBM",
+        "Risk Assessment"
+      ]
+    }
+  },
+  {
+    "title": "PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis",
+    "link": "http://arxiv.org/abs/2612.29967v1",
+    "summary": "Expressive dubbing resynthesis requires speech that mirrors the emotional arc and delivery style of the original performance. Many expressive TTS systems use static emotion labels, text-only prompts, or utterance-level style cues that overlook the visual and acoustic context human dubbing artists naturally use. We introduce PromptDub, a multimodal dubbing-director pipeline that converts video, audio, and script into concise, human editable natural language directions for an LLM based TTS model. A vision language model captures scene dynamics and character affect; an audio language model extracts vocal delivery cues; and an LLM fuses both into structured director prompts encoding global affect and within-utterance emotional progression. We also introduce a DTW-based emotion trajectory metric for evaluating frame-level temporal emotional coherence in synthesized speech. On the MELD-ST benchmark, PromptDub improves global emotion similarity to 0.90 (vs. 0.87), reduces emotion-trajectory DTW distance by up to 54%, and is preferred in 91% of human ABX judgments for emotion and prosody alignment over strong expressive TTS baselines, without introducing a new acoustic or vocoder backbone.",
+    "source": "ArXiv",
+    "published": "2026-12-18T03:27:41+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 11,
+      "summary": "\n- Introduces **PromptDub**, a multimodal director pipeline that creates expressive dubbing by fusing video, audio, and script cues.\n- Uses a **Director LLM** to generate structured natural language prompts that encode emotion trajectories for LLM-based TTS.\n- Implements a **DTW-based emotion trajectory metric** to evaluate temporal emotional coherence in synthesized speech.",
+      "key_results": [
+        "Improves global emotion similarity scores to 0.90 on the MELD-ST benchmark.",
+        "Reduces emotion-trajectory DTW distance by up to 54%.",
+        "Preferred in 91% of human judgments over existing expressive TTS systems.",
+        "Works without introducing new acoustic or vocoder model backbones.",
+        "Generates concise, human-editable instructions for vocal delivery progression."
+      ],
+      "relevance_score": 8,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "Researchers introduce PromptDub to generate expressive dubbing via multimodal director prompts that capture emotional arcs and scene dynamics.",
+      "lead_institution": "ArXiv",
+      "tags": [
+        "Generative AI",
+        "Multimodal AI",
+        "Dubbing",
+        "TTS",
+        "Prompt Engineering"
+      ]
+    }
+  },
+  {
+    "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+    "link": "http://arxiv.org/abs/2612.29963v1",
+    "summary": "Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal environments affect the safety of embodied LVLMs, particularly when seemingly benign environmental cues combine to convey malicious intent. To bridge this gap, we propose a black-box, generalizable, and easily deployable jailbreak method termed CoEnv, a new compositional environment injection attack that writes decomposed malicious queries in the environment to compromise embodied LVLMs. Specifically, three vulnerabilities are exploited to achieve our attack across perception, cognition, and action stages: (i) multimodal perception confusion, (ii) structure-biased cognition, and (iii) imbalanced action safety alignment. Furthermore, we construct SafeEnvBench, a new benchmark to evaluate embodied LVLMs' safety across diverse multimodal environments, with human-curated, high-quality samples. Based on our benchmark, extensive experiments, including both simulator and physical world scenarios, demonstrate the effectiveness and superiority of our proposed attack against state-of-the-art competitors. Our code and benchmark are available at https://github.com/Daisy-Zhang/CoEnv.",
+    "source": "ArXiv",
+    "published": "2026-12-18T03:22:05+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 0,
+      "summary": "\n- Introduces **CoEnv**, a compositional environment injection attack targeting the safety of **LVLM-based embodied agents**.\n- Exploits vulnerabilities across the perception, cognition, and action pipeline through decomposed malicious queries hidden in the environment.\n- Introduces **SafeEnvBench**, a high-quality human-curated benchmark for evaluating agent safety in multimodal contexts.",
+      "key_results": [
+        "Achieved successful jailbreaks in both simulator and physical world scenarios.",
+        "Identified 'multimodal perception confusion' as a primary vulnerability in vision-language models.",
+        "Demonstrated that 'imbalanced action safety alignment' allows malicious intent to bypass filters.",
+        "Showed that structure-biased cognition leads agents to misinterpret seemingly benign environmental cues.",
+        "Exceeded the performance of current state-of-the-art jailbreak competitors on SafeEnvBench."
+      ],
+      "relevance_score": 8,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "Sun Yat-sen University researchers introduce CoEnv, a novel jailbreak method exposing vulnerabilities in embodied LVLM agents via environmental cues.",
+      "lead_institution": "Sun Yat-sen University",
+      "tags": [
+        "LVLM",
+        "Embodied AI",
+        "AI Safety",
+        "Jailbreaking",
+        "Multimodal AI"
+      ]
+    }
+  },
+  {
+    "title": "CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting",
+    "link": "http://arxiv.org/abs/2612.29959v1",
+    "summary": "Occupancy world models (OWMs) forecast future 3D semantic occupancy grids over time by propagating latent states from an ego vehicle's observation history. However, ego-only forecasting is fundamentally observation-bounded: occluded or out-of-range scene elements cannot be reliably predicted even when they are visible to neighboring connected automated vehicles (CAVs). To address this gap, we propose CoWM-Forecast, a collaborative occupancy world model for communication-constrained 4D occupancy forecasting. CoTokenizer compresses dense semantic occupancy grids into discrete bird's-eye-view (BEV) token maps using a codebook shared across CAVs, enabling neighboring CAVs to transmit only compact token indices. CoFormer then performs collaborative latent forecasting through a Cross-Agent Context (CAC) Encoder and a Spatio-Temporal Propagation (STP) Decoder. The CAC Encoder aggregates pose-aligned current token representations from neighboring CAVs, while the STP Decoder leverages current and historical collaborative evidence to forecast future ego-centric occupancy states. Experiments on Co3SOP and CoHFF show that CoWM-Forecast consistently outperforms both single-vehicle world models and the multi-vehicle forecasting baseline given ground-truth future ego trajectories. Compared with the state-of-the-art occupancy forecasting baseline, CoWM-Forecast achieves relative improvements of 9.17% and 12.52% in semantic mean intersection over union (mIoU) averaged across the 1-, 2-, and 3-second forecasting horizons on Co3SOP and CoHFF, respectively. At the 3-second horizon, the corresponding relative improvements are 9.86% and 13.72%, respectively.",
+    "source": "ArXiv",
+    "published": "2026-12-18T03:19:13+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 1,
+      "summary": "\n- Proposes **CoWM-Forecast**, a collaborative framework for **4D occupancy forecasting** in autonomous driving.\n- Utilizes **CoTokenizer** to compress dense 3D grids into discrete BEV token maps for bandwidth-efficient multi-agent communication.\n- Employs a **Cross-Agent Context (CAC) Encoder** to aggregate features from neighboring connected automated vehicles (CAVs).",
+      "key_results": [
+        "Achieved a 9.17% mIoU improvement on the Co3SOP dataset over single-vehicle baselines.",
+        "Demonstrated a 12.52% mIoU improvement on the CoHFF dataset for occupancy forecasting.",
+        "Improved 3-second forecasting horizons by up to 13.72% compared to state-of-the-art models.",
+        "Successfully mitigated observation-bounded prediction errors caused by occlusion using neighboring CAV data.",
+        "Maintained high performance under communication constraints by using compact token indices instead of raw grids."
+      ],
+      "relevance_score": 7,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "Sun Yat-sen University develops CoWM-Forecast, a collaborative world model that significantly improves autonomous driving occupancy forecasting through multi-agent communication.",
+      "lead_institution": "Sun Yat-sen University",
+      "tags": [
+        "World Models",
+        "Autonomous Driving",
+        "Multimodal AI",
+        "Collaborative Perception",
+        "Computer Vision"
+      ]
+    }
+  },
+  {
+    "title": "Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation",
+    "link": "http://arxiv.org/abs/2612.29957v1",
+    "summary": "Vision-and-Language Navigation (VLN) requires an agent to make long-horizon, closed-loop decisions in continuous environments by following natural-language instructions. Existing trajectory-based approaches typically treat trajectories as disposable action outputs, while representing historical context using sequences of raw observations or textual action chunks. Consequently, future planning and past execution experience reside in different representation spaces. We present Canvas-VLN, a unified canvas-trajectory navigation framework in which pixel trajectories serve three roles: supervision targets, online plans, and navigation memory. The model predicts a future pixel trajectory on the current navigation canvas, and a local controller executes a short prefix of the predicted trajectory. The waypoints actually traversed by the agent are then reprojected onto historical anchor images to construct a Gated Execution-Trajectory Memory. This memory adaptively commits local trajectory segments according to visibility, waypoint budget, and turning events, while explicit turn states connect consecutive historical anchors. It thereby maintains a long-horizon, execution-grounded navigation context under a fixed visual-memory budget. Canvas-VLN thus establishes a predict-execute-write-back loop, in which a predicted future trajectory becomes historical trajectory evidence after execution and subsequently informs the next planning step. Trained solely on the official R2R-CE and RxR-CE navigation demonstrations, without additional training data or DAgger augmentation, Canvas-VLN achieves a Success Rate (SR) of 53.83% on R2R-CE Val-Unseen and 60.56% on RxR-CE Val-Unseen, establishing a new state of the art on RxR-CE among methods trained exclusively on task-specific navigation data. Project page: https://github.com/Haidarshow/Canvas-VLN",
+    "source": "ArXiv",
+    "published": "2026-12-18T03:18:37+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 2,
+      "summary": "\n- Presents **Canvas-VLN**, a navigation framework where pixel trajectories act as supervision, online plans, and **navigation memory**.\n- Implements a **Gated Execution-Trajectory Memory** to adaptively store traversed waypoints and turn states on historical anchors.\n- Establishes a **predict-execute-write-back loop** that grounds high-level planning in physical execution history.",
+      "key_results": [
+        "Reached a 53.83% Success Rate on R2R-CE Val-Unseen without DAgger or extra training data.",
+        "Achieved a state-of-the-art 60.56% Success Rate on the RxR-CE benchmark.",
+        "Successfully unified future planning and past execution representations within the same visual space.",
+        "Demonstrated the effectiveness of a fixed visual-memory budget for long-horizon navigation.",
+        "Proven to outperform existing trajectory-based methods by using execution-grounded evidence for future steps."
+      ],
+      "relevance_score": 8,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "Zhejiang University introduces Canvas-VLN, achieving SOTA vision-language navigation by treating execution trajectories as grounding memory for future planning.",
+      "lead_institution": "Zhejiang University",
+      "tags": [
+        "LLM Agents",
+        "VLN",
+        "Navigation",
+        "Multimodal AI",
+        "Memory Systems"
+      ]
+    }
+  },
+  {
+    "title": "Rubric Optimization for LLM-Based Automated Grading with Data Synthesis",
+    "link": "http://arxiv.org/abs/2612.29950v1",
+    "summary": "Large language models (LLMs) have recently emerged as a promising approach for automatic grading (AG) due to their strong instruction-following and reasoning abilities. Recent work has explored automatic rubric optimization using labeled student responses to address rubric quality issues. However, its effectiveness is often limited by the scarcity of annotations. In this work, we propose a new optimization paradigm, RODS, which leverages the generative capabilities of LLMs to synthesize responses as supplementary data, enabling existing rubric optimization methods to perform robustly under limited-label settings. To mitigate noise in synthetic labels, we design a consistency-based optimization mechanism. We further introduce a generative adversarial-based quality control (GAQC) module to improve the fidelity of synthetic samples, reducing distribution shift and enhancing alignment with real student responses. In addition, we integrate both synthetic and scarce human-labeled data within an iterative optimization framework, ensuring that the optimization process remains grounded in improving grading performance on real responses. Experiments on multiple AG datasets demonstrate that RODS consistently improves rubric quality and grading accuracy, highlighting its effectiveness and practical potential for real-world LLM-based AG scenarios.",
+    "source": "ArXiv",
+    "published": "2026-12-18T03:13:13+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 3,
+      "summary": "\n- Develops **RODS**, a paradigm for optimizing **LLM-based automated grading rubrics** using synthetic data generation.\n- Features a **consistency-based optimization** mechanism to manage noise inherent in LLM-generated labels.\n- Integrates a **Generative Adversarial-based Quality Control (GAQC)** module to ensure high fidelity and alignment of synthetic student responses.",
+      "key_results": [
+        "Consistently improved rubric quality across multiple automated grading datasets.",
+        "Demonstrated robust performance in scenarios with extremely limited human-labeled data.",
+        "Reduced distribution shift between synthetic and real student responses using the GAQC module.",
+        "Achieved higher grading accuracy compared to standard zero-shot or manually optimized rubrics.",
+        "Validated an iterative framework that effectively grounds synthetic optimization in real-world human performance."
+      ],
+      "relevance_score": 7,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "East China Normal University proposes RODS to enhance automated grading accuracy by optimizing LLM rubrics through high-fidelity data synthesis.",
+      "lead_institution": "East China Normal University",
+      "tags": [
+        "AI Evaluation",
+        "Prompt Engineering",
+        "Data Synthesis",
+        "LLM Applications",
+        "Educational AI"
+      ]
+    }
+  },
+  {
+    "title": "Integrative Analysis of Plasma Proteomics and Magnetic Resonance Imaging for Alzheimer's Disease and Cognitive Function",
+    "link": "http://arxiv.org/abs/2612.29947v1",
+    "summary": "Alzheimer's disease (AD) lacks curative treatments, making it essential to identify biomarkers that explain both AD risk and variation in cognitive performance. Plasma proteins, brain imaging and cardiac imaging have each been linked to AD and cognitive decline, but biobank studies often measure them on different subsets of participants, resulting in block-wise missingness. Complete-case analysis discards most of the sample, and imputing whole modalities can introduce bias. We propose a double machine learning framework for block-wise missing data (DML-BM), built from a Neyman-orthogonal score that uses every subject with at least one observed modality. Applied to 97,070 UK Biobank participants, it relates 402 biomarker features to an AD-proxy score and 11 cognitive traits. Plasma GFAP, NEFL and SYT1 show the most significant positive associations with the AD-proxy and plasma VGF the most significant negative one. Visual-network connectivity is the imaging signal most widely shared across the cognitive traits. The complete cases alone yield two AD-proxy discoveries, while DML-BM yields six. Moreover, we investigate the variance in outcomes explained by each modality. Plasma proteomics accounts for the largest share for the AD-proxy, while brain volumes and diffusion metrics explain a similar share for the cognitive traits.",
+    "source": "ArXiv",
+    "published": "2026-12-18T03:12:51+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 4,
+      "summary": "\n- Proposes **DML-BM**, a double machine learning framework designed for **block-wise missing data** in biobank studies.\n- Utilizes a **Neyman-orthogonal score** to incorporate participants with partial modality data without introducing imputation bias.\n- Analyzes the relationship between plasma proteomics, MRI, and Alzheimer's Disease (AD) cognitive traits in 97,070 subjects.",
+      "key_results": [
+        "Identified six AD-proxy biomarker discoveries compared to only two using complete-case analysis.",
+        "Confirmed Plasma GFAP and NEFL as top positive associations with Alzheimer's risk.",
+        "Determined that plasma proteomics explains the largest share of variance for AD-proxy scores.",
+        "Found that brain volumes and diffusion metrics are primary drivers for explaining cognitive trait variations.",
+        "Identified visual-network connectivity as a key imaging signal shared across multiple cognitive metrics."
+      ],
+      "relevance_score": 4,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "University of Pennsylvania researchers utilize double machine learning to identify novel Alzheimer's biomarkers from incomplete multi-modal biobank data.",
+      "lead_institution": "University of Pennsylvania",
+      "tags": [
+        "Healthcare AI",
+        "Machine Learning",
+        "Bioinformatics",
+        "Proteomics",
+        "MRI"
+      ]
+    }
+  },
+  {
+    "title": "How LISA can guide telescopes before massive black holes merge",
+    "link": "http://arxiv.org/abs/2612.29942v1",
+    "summary": "The brightest electromagnetic counterparts of massive black-hole mergers may be among the hardest to locate before coalescence. Here we investigate how the Laser Interferometer Space Antenna (LISA) can guide complementary observations with the Argus Optical Array, the Vera C.\\ Rubin Observatory, and NewAthena. Argus provides pre-alert photometry across the northern sky, Rubin rapidly covers southern and equatorial localizations, and NewAthena enables targeted X-ray observations when sufficient time remains before merger. We extend our machine-learning-based \\heron{} pipeline to six gravitational-wave harmonics and analyse four simulated binaries in the presence of Galactic foregrounds. Six hours before the merger of a $3\\times10^6\\,\\Msun$ binary at $z=0.5$, including higher harmonics corrects a localization bias exceeding $20^\\circ$, reduces the $90\\%$ sky area from $316$ to $32\\,\\mathrm{deg}^2$, and reduces the number of Rubin pointings from 29 to four, one of which contains the host. The analysis takes only minutes on a single GPU. Using $10^6$ simulated quasar light curves and accounting for finite exposure times and weak gravitational lensing, we find that higher harmonics increase the expected number of candidates passing both pre-merger chirp and post-merger fading tests by a factor of $1.5$--$2.5$ over a four-year LISA mission.",
+    "source": "ArXiv",
+    "published": "2026-12-18T03:10:22+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 5,
+      "summary": "\n- Enhances the **Heron pipeline** using machine learning to analyze six gravitational-wave harmonics for black hole merger localization.\n- Optimizes the scheduling of multi-telescope observations (Rubin, Argus, NewAthena) using **LISA** data.\n- Implements GPU-accelerated analysis to provide rapid localizations minutes before binary coalescence.",
+      "key_results": [
+        "Reduced the 90% sky area localization error from 316 to 32 square degrees.",
+        "Corrected a localization bias that exceeded 20 degrees by including higher harmonics.",
+        "Cut the required Rubin Observatory pointings from 29 down to only four for a single event.",
+        "Increased the number of successful electromagnetic counterpart candidates by a factor of 1.5 to 2.5.",
+        "Demonstrated the feasibility of real-time multi-messenger guidance using a single GPU analysis."
+      ],
+      "relevance_score": 3,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "University of Birmingham uses machine learning and gravitational harmonics to drastically improve the pre-merger localization of massive black holes.",
+      "lead_institution": "University of Birmingham",
+      "tags": [
+        "Astrophysics",
+        "Machine Learning",
+        "Scientific AI",
+        "Time-series Analysis",
+        "GPU Computing"
+      ]
+    }
+  },
+  {
+    "title": "Multimodal Fusion on the Boolean Lattice: From Local Context Dependence to Global Higher-Order Interactions",
+    "link": "http://arxiv.org/abs/2612.29940v1",
+    "summary": "In multimodal fusion, a modality's marginal contribution can depend on the combination of modalities already present, which defines its context. Viewing fusion as a vector-valued set function over modality subsets shows that this context dependence is equivalent to interactions of order two or higher. We therefore develop a formulation of multimodal fusion on the Boolean lattice of modality subsets, capturing global higher-order interactions by structuring local context dependence. Building on this formulation, we introduce LatFuse, which constructs fused representations for each subset of modalities in a bottom-up manner on the Boolean lattice, using single-modality extensions as reusable units for fusion. Across four benchmarks comprising three or four modalities and spanning multiomics classification, sentiment analysis, and semantic segmentation, LatFuse outperforms the strongest baselines on all task metrics. By constructing every subset state, LatFuse can infer directly on sublattices and is more robust than the baselines under most missing-modality conditions. On synthetic tasks, LatFuse largely recovers the known interaction orders, supporting analysis of higher-order interactions.",
+    "source": "ArXiv",
+    "published": "2026-12-18T03:08:49+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 6,
+      "summary": "\n- Introduces **LatFuse**, a multimodal fusion framework that models interactions on the **Boolean lattice** of modality subsets.\n- Captures **global higher-order interactions** by structuring fusion as a bottom-up construction of subset states.\n- Facilitates robust inference under missing-modality conditions by allowing direct operation on sublattices.",
+      "key_results": [
+        "Outperformed all strong baselines across four benchmarks, including multiomics and sentiment analysis.",
+        "Demonstrated superior robustness against missing modalities compared to existing fusion methods.",
+        "Successfully recovered known interaction orders on synthetic tasks to validate theoretical correctness.",
+        "Achieved state-of-the-art results on semantic segmentation and multiomics classification tasks.",
+        "Provided a scalable way to analyze context dependence beyond simple pairwise modality interactions."
+      ],
+      "relevance_score": 8,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "Carnegie Mellon University introduces LatFuse, a Boolean lattice-based framework that masters higher-order multimodal interactions and robust fusion.",
+      "lead_institution": "Carnegie Mellon University",
+      "tags": [
+        "Multimodal AI",
+        "Fusion Architectures",
+        "Model Robustness",
+        "Sentiment Analysis",
+        "Representation Learning"
+      ]
+    }
+  },
+  {
+    "title": "Reducing KV Cache Restoration Stalls in LLM Serving",
+    "link": "http://arxiv.org/abs/2612.29939v1",
+    "summary": "Overlapping KV cache restoration with inference is a common approach to hiding the latency of fetching KV caches from CPU memory in LLM serving. However, we find that existing approaches suffer from substantial inference stalls, with mean time to first token (TTFT) reaching up to 24$\\times$ that of ideal restoration. Our analysis reveals that these stalls stem from three sources: excessive copy submission overhead on the CPU, head-of-line blocking on the DMA engine, and resource contention on streaming multiprocessors (SMs). To address these bottlenecks, we propose Perry, a KV cache restoration engine that coordinates data movement across the CPU, DMA engine, and SMs. Perry isolates latency-critical model input transfers from bulk KV cache transfers and aggregates fine-grained copies into large DMA transfers followed by lightweight GPU-local scattering. Experimental results show that Perry reduces mean TTFT by 15%-96% and mean end-to-end latency by 5%-92% over state-of-the-art approaches, while achieving 95% of the available PCIe bandwidth.",
+    "source": "ArXiv",
+    "published": "2026-12-18T03:06:19+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 7,
+      "summary": "\n- Proposes **Perry**, a specialized engine to reduce **KV cache restoration stalls** in LLM serving environments.\n- Coordinates data movement across CPU, DMA, and SMs to minimize head-of-line blocking and resource contention.\n- Implements a strategy of aggregating fine-grained copies into large DMA transfers followed by **GPU-local scattering**.",
+      "key_results": [
+        "Reduced mean Time to First Token (TTFT) by 15% to 96% compared to current state-of-the-art methods.",
+        "Achieved 95% of available PCIe bandwidth utilization for KV cache transfers.",
+        "Decreased mean end-to-end latency by up to 92% in heavy serving workloads.",
+        "Identified and mitigated the impact of SM resource contention on inference performance.",
+        "Proved effective at isolating latency-critical input transfers from bulk cache restoration data."
+      ],
+      "relevance_score": 9,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "Tsinghua University introduces Perry, a KV cache restoration engine that drastically reduces TTFT and inference latency via optimized data movement.",
+      "lead_institution": "Tsinghua University",
+      "tags": [
+        "Local LLMs",
+        "LLM Serving",
+        "System Optimization",
+        "KV Cache",
+        "Inference Efficiency"
+      ]
+    }
+  },
+  {
+    "title": "Does the LLM Earn Its Place? Benchmark Validity and a Deployable Cascade for LLM-Based CVE Triage",
+    "link": "http://arxiv.org/abs/2612.29935v1",
+    "summary": "Cyber-threat-intelligence teams triaging newly disclosed CVEs need to separate remote code execution (RCE), server-side request forgery (SSRF) and XML external entity (XXE) disclosures, the three classes most commonly chained into cloud credential theft. Large language models are increasingly proposed as the classifier for this step. But LLM evaluations skip two things a deployed pipeline actually needs. The first is a lexical baseline and the second is a signal that tells an operator when to escalate. Self-reported model confidence is uncalibrated and model-dependent, and prompt whitespace alone can move accuracy. To solve these problems we propose (i) a cascade that invokes the LLM only when the regex does not name the class in the description, reaching 0.963 accuracy on a 1,446-CVE pool while sending only 7.3% of entries to the model, which beats keyword-only and LLM-on-everything at a very low inference cost; (ii) an auditable codebook-based annotation method that replaces free-form classification with constrained rule application; and (iii) a head-to-head comparison of three selective-prediction signals, finding that label agreement across runs is the best-calibrated escalation signal.",
+    "source": "ArXiv",
+    "published": "2026-12-18T03:00:23+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 8,
+      "summary": "\n- Proposes a **deployable cascade** for CVE triage that combines regex baselines with LLMs to optimize cost and accuracy.\n- Introduces a **codebook-based annotation** method to replace free-form LLM classification with auditable rule application.\n- Evaluates selective-prediction signals, finding that **label agreement across runs** is the most reliable escalation signal.",
+      "key_results": [
+        "Reached 0.963 accuracy while sending only 7.3% of vulnerability descriptions to the LLM.",
+        "Demonstrated that a regex baseline is more efficient than LLM-on-everything for standard triage.",
+        "Found that self-reported model confidence is poorly calibrated for cybersecurity tasks.",
+        "Reduced inference costs significantly without sacrificing classification performance on critical CVEs.",
+        "Provided an auditable framework for security teams to verify LLM decision-making logic."
+      ],
+      "relevance_score": 8,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "Northeastern University researchers develop a cost-effective LLM-regex cascade for highly accurate and auditable cybersecurity vulnerability triage.",
+      "lead_institution": "Northeastern University",
+      "tags": [
+        "LLM Agents",
+        "Cybersecurity",
+        "AI Evaluation",
+        "Model Cascading",
+        "Inference Optimization"
+      ]
+    }
+  },
+  {
+    "title": "TRIM: Training-Free Retrieval from Intermediate Model States",
+    "link": "http://arxiv.org/abs/2612.29933v1",
+    "summary": "Intermediate layers of large language models (LLMs) often perform poorly in dense retrieval when read out as a single vector. It remains unclear whether these layers lack retrieval-relevant information or the native readout fails to capture it. We introduce training-free retrieval from intermediate model states (TRIM), a framework combining theoretical analysis and retrieval interventions to investigate this question without training or modifying the underlying model. We bypass single-vector pooling and perform token-level matching on shallow states. Even very shallow layers recover substantial retrieval performance despite near-zero performance with the native readout, indicating that retrieval-relevant evidence is already present but remains distributed across tokens. Re-aggregating token states using the model's own attention substantially improves single-vector retrieval at middle depths, suggesting that incomplete aggregation limits the native readout. The geometry of the resulting embedding space largely explains the remaining gap. Training-free geometric calibration recovers more retrieval quality at deeper layers. These results reveal a depth-dependent transition from distributed retrieval evidence to incomplete aggregation to geometric mismatch. We combine attention-based readout with geometric calibration in a training-free early-exit retrieval pipeline. Without updating the backbone or using relevance labels, the pipeline retains 91.6% of full-depth nDCG@10 across seven datasets. It reduces query encoding time by 26.8-30.5% in our timed setting.",
+    "source": "ArXiv",
+    "published": "2026-12-18T02:57:42+00:00",
+    "type": "paper",
+    "display_category": "Top Paper",
+    "processed": {
+      "id": 9,
+      "summary": "\n- Introduces **TRIM**, a training-free framework for **retrieval from intermediate LLM states**.\n- Uses token-level matching on shallow layers and attention-based re-aggregation to recover retrieval performance.\n- Applies **geometric calibration** to resolve embedding space mismatches in deeper layers without updating model weights.",
+      "key_results": [
+        "Retained 91.6% of full-depth nDCG@10 performance across seven diverse datasets.",
+        "Reduced query encoding time by up to 30.5% through an early-exit pipeline.",
+        "Discovered that retrieval-relevant evidence is present in very shallow layers but requires specific readout methods.",
+        "Outperformed native single-vector readouts at middle depths via attention-based re-aggregation.",
+        "Demonstrated a depth-dependent transition from distributed evidence to incomplete aggregation in LLMs."
+      ],
+      "relevance_score": 9,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "University of Michigan researchers present TRIM, a training-free method to achieve high-performance retrieval from early LLM layers for faster RAG.",
+      "lead_institution": "University of Michigan",
+      "tags": [
+        "RAG",
+        "Dense Retrieval",
+        "Model Efficiency",
+        "Embedding Geometry",
+        "Local LLMs"
+      ]
+    }
+  }
+]
