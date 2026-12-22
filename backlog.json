@@ -1,32 +1,497 @@
 [
   {
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "link": "https://openai.com/index/human-oversight-of-ai-research",
-    "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+    "title": "Introducing OpenAI Voyager",
+    "link": "https://openai.com/index/voyager",
+    "summary": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>",
     "source": "OpenAI News",
-    "published": "2026-12-18T11:30:00+00:00",
+    "published": "2026-12-21T14:00:00+00:00",
     "type": "blog",
     "display_category": "Top News",
     "processed": {
       "id": 0,
-      "summary": "<br>\u2022 Develops a framework for **human-in-the-loop** evaluation of AI agents performing scientific research.<br>\u2022 Monitors **Codex-mediated** experiment design to identify where human oversight is most effective.<br>\u2022 Assesses the ability of researchers to detect errors or biases in **agentic workflows**.",
+      "summary": "- **Program Launch**: Introduces **OpenAI Voyager**, a specialized access initiative for companies and researchers.\n- **Capability Access**: Provides early pathways to next-generation **AI capabilities** ahead of broad commercial availability.\n- **Strategic Impact**: Targets longstanding scientific and enterprise bottlenecks to unlock previously infeasible solutions.",
       "key_results": [
-        "Quantified researcher detection rates for agent errors",
-        "Framework for auditing AI research decisions",
-        "Benchmarking expert oversight in scientific discovery",
-        "Validation of Codex as a research collaborator",
-        "Insights into maintaining safety in autonomous R&D"
+        "Launches the OpenAI Voyager access program.",
+        "Targets both enterprise organizations and academic researchers.",
+        "Focuses on deploying next-major-leap AI capabilities.",
+        "Aims to solve longstanding complex domain problems.",
+        "Positions early access as a catalyst for breakthrough outcomes."
       ],
-      "relevance_score": 8,
-      "signal_type": "Paper",
-      "one_sentence_takeaway": "OpenAI introduces a framework to measure how effectively human researchers can supervise autonomous agent-mediated scientific experiments.",
-      "lead_institution": "OpenAI",
+      "relevance_score": 4,
+      "signal_type": "Release",
+      "one_sentence_takeaway": "OpenAI launches Voyager to give enterprises and researchers early access to next-generation AI capabilities.",
+      "lead_institution": "OpenAI News",
       "tags": [
-        "AI Agents",
-        "Human Oversight",
+        "OpenAI Voyager",
+        "Generative AI Trends",
+        "Enterprise AI",
+        "Research Access",
+        "Frontier Models"
+      ]
+    }
+  },
+  {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "link": "https://openai.com/index/gpt-ada-physics",
+    "summary": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>",
+    "source": "OpenAI News",
+    "published": "2026-12-21T06:00:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 1,
+      "summary": "- **Scientific Application**: Highlights two physics preprints utilizing **GPT-Ada** for complex theoretical and computational modeling.\n- **Cosmology Modeling**: Assisted physicists in formulating models describing an **accelerating universe**.\n- **Particle Physics**: Advanced efforts toward real-time simulation of the **Standard Model**.\n- **Research Impact**: Demonstrates frontier reasoning models accelerating progress on decades-old scientific challenges.",
+      "key_results": [
+        "Documents two physics preprints leveraging GPT-Ada.",
+        "Supports modeling of an accelerating universe.",
+        "Brings real-time Standard Model simulation closer to feasibility.",
+        "Addresses decades-old open problems in theoretical physics.",
+        "Showcases AI utility in advanced scientific reasoning."
+      ],
+      "relevance_score": 7,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "OpenAI reports physicists used GPT-Ada in two preprints to model an accelerating universe and Standard Model simulations.",
+      "lead_institution": "OpenAI News",
+      "tags": [
+        "GPT-Ada",
+        "Reasoning Models",
+        "AI for Science",
+        "Physics Simulation",
+        "Generative AI Trends"
+      ]
+    }
+  },
+  {
+    "title": "The next generation of game development",
+    "link": "https://openai.com/index/next-generation-game-development",
+    "summary": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>",
+    "source": "OpenAI News",
+    "published": "2026-12-21T05:44:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 2,
+      "summary": "- **Rapid Prototyping**: OpenAI leveraged **GPT-Ada** to build two complete video games within a two-week timeframe.\n- **Production Workflows**: Adapted **CRITTERZ** in collaboration with filmmakers alongside developing **Bite Size Town** from scratch.\n- **Industry Impact**: Illustrates high-velocity **vibe coding** and agentic asset/logic generation for interactive media.",
+      "key_results": [
+        "Built two playable games in just two weeks.",
+        "Used GPT-Ada across end-to-end game creation workflows.",
+        "Adapted CRITTERZ directly with filmmaking collaborators.",
+        "Created Bite Size Town entirely from scratch.",
+        "Demonstrates compressed development cycles for interactive entertainment."
+      ],
+      "relevance_score": 6,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "OpenAI built two video games in two weeks using GPT-Ada, adapting CRITTERZ and creating Bite Size Town.",
+      "lead_institution": "OpenAI News",
+      "tags": [
+        "GPT-Ada",
+        "Vibe Coding",
+        "Game Development",
+        "LLM Agents",
+        "Generative AI Trends"
+      ]
+    }
+  },
+  {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "summary": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>",
+    "source": "OpenAI News",
+    "published": "2026-12-21T00:00:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 3,
+      "summary": "- **Model Architecture & Efficiency**: Deploys **GPT-6.3 Astra** within Hebbia's analytical workflows to streamline multi-step reasoning.\n- **Quantitative Gain**: Achieves accurate target answers in **40% fewer steps** compared to prior baselines.\n- **Enterprise Impact**: Reduces manual data aggregation overhead so financial deal teams can focus on strategic interpretation.",
+      "key_results": [
+        "Integrates GPT-6.3 Astra into Hebbia's workflow platform.",
+        "Reduces steps required to reach correct answers by 40%.",
+        "Minimizes time spent aggregating and reconciling financial figures.",
+        "Enables deal teams to focus on higher-order analysis.",
+        "Demonstrates measurable reasoning efficiency gains in production."
+      ],
+      "relevance_score": 7,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "OpenAI highlights Hebbia using GPT-6.3 Astra to reach accurate answers in 40% fewer reasoning steps.",
+      "lead_institution": "OpenAI News",
+      "tags": [
+        "GPT-6.3 Astra",
+        "Reasoning Models",
+        "LLM Agents",
         "AI Evaluation",
-        "Scientific Research",
-        "Codex"
+        "Enterprise RAG"
+      ]
+    }
+  },
+  {
+    "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "summary": "<p>Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
+    "source": "OpenAI News",
+    "published": "2026-12-21T00:00:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 4,
+      "summary": "- **Specialized Model Release**: Introduces **GPT-6.2 Cyber**, a domain-specific frontier model tailored for defensive and offensive security analysis.\n- **Core Capabilities**: Engineered specifically for **vulnerability research** and complex **binary reverse engineering**.\n- **Controlled Distribution**: Released with early access gated through the **Daybreak Red** cyber-critical program.",
+      "key_results": [
+        "Launches GPT-6.2 Cyber for specialized security workflows.",
+        "Targets automated vulnerability discovery and research.",
+        "Supports low-level binary reverse engineering tasks.",
+        "Provides gated early access via Daybreak Red.",
+        "Establishes dedicated cyber-critical model tiering."
+      ],
+      "relevance_score": 7,
+      "signal_type": "Release",
+      "one_sentence_takeaway": "OpenAI introduces GPT-6.2 Cyber through Daybreak Red for vulnerability research and binary reverse engineering.",
+      "lead_institution": "OpenAI News",
+      "tags": [
+        "GPT-6.2 Cyber",
+        "Cybersecurity AI",
+        "Reasoning Models",
+        "Reverse Engineering",
+        "Daybreak Red"
+      ]
+    }
+  },
+  {
+    "title": "Updating Claude\u2019s constitution",
+    "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "summary": "We\u2019ve updated Claude\u2019s constitution, which describes the character and behavior we\u2019re aiming for in training Claude.",
+    "source": "Anthropic News",
+    "published": "2026-12-21T00:00:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 5,
+      "summary": "- **Alignment Specification**: Anthropic updated **Claude's constitution**, the foundational document governing model character and behavior.\n- **Training Integration**: Directly informs **Constitutional AI** training loops and behavioral reward shaping.\n- **Governance Impact**: Establishes updated behavioral guardrails and value alignment priorities for current and future Claude models.",
+      "key_results": [
+        "Publishes an updated version of Claude's constitution.",
+        "Refines target character and behavioral norms for Claude.",
+        "Guides alignment objectives during model training.",
+        "Reinforces transparent specification of AI behavioral principles.",
+        "Applies across ongoing Claude model development cycles."
+      ],
+      "relevance_score": 7,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "Anthropic updates Claude's constitution to refine the character and behavioral principles guiding model training.",
+      "lead_institution": "Anthropic News",
+      "tags": [
+        "Constitutional AI",
+        "AI Alignment",
+        "Model Fine-tuning",
+        "Claude",
+        "Generative AI Trends"
+      ]
+    }
+  },
+  {
+    "title": "Piloting a speed limit on AI self-improvement",
+    "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+    "source": "Anthropic News",
+    "published": "2026-12-21T00:00:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 6,
+      "summary": "- **Safety Experiment**: Documents an empirical pilot restricting a new **frontier model** from participating in internal capabilities research.\n- **Control Mechanism**: Enforced a deliberate **14-day speed limit** on recursive **AI self-improvement** loops.\n- **Governance Impact**: Provides practical lessons on pacing automated R&D and evaluating self-improvement risks.",
+      "key_results": [
+        "Piloted a 14-day holdback on a new frontier model.",
+        "Prevented the model from assisting in capabilities research.",
+        "Tested operational feasibility of AI self-improvement speed limits.",
+        "Gathered empirical learnings on internal deployment controls.",
+        "Informs frontier AI safety governance and pacing policies."
+      ],
+      "relevance_score": 7,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "Anthropic shares findings from piloting a 14-day speed limit restricting a frontier model from self-improvement research.",
+      "lead_institution": "Anthropic News",
+      "tags": [
+        "AI Self-Improvement",
+        "AI Safety",
+        "AI Evaluation",
+        "Frontier Models",
+        "Generative AI Trends"
+      ]
+    }
+  },
+  {
+    "title": "Accelerating Meta\u2019s Migration to Post-Quantum Cryptography",
+    "link": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+    "summary": "<p>We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems and users are secure for the long term. We plan [...]</p>\n<p><a class=\"btn btn-secondary understrap-read-more-link\" href=\"https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/\">Read More...</a></p>\n<p>The post <a href=\"https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/\">Accelerating Meta\u2019s Migration to Post-Quantum Cryptography</a> appeared first on <a href=\"https://engineering.fb.com\">Engineering at Meta</a>.</p>",
+    "source": "Engineering at Meta",
+    "published": "2026-12-21T17:00:08+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 8,
+      "summary": "- **Infrastructure Shift**: Meta is accelerating its transition away from classical-only public-key encryption toward **post-quantum cryptography**.\n- **AI-Driven Catalyst**: Cites recent progress in **AI-assisted cryptanalysis** narrowing estimated security margins of current encryption standards.\n- **Security Impact**: Aims to future-proof long-term platform and user data confidentiality against emerging computational threats.",
+      "key_results": [
+        "Accelerates Meta's migration to vetted post-quantum cryptography.",
+        "Moves away from classical-only public-key cryptography standards.",
+        "Identifies AI-assisted cryptanalysis progress as a key driver.",
+        "Re-evaluates security margins of existing encryption protocols.",
+        "Prioritizes long-term protection for Meta systems and users."
+      ],
+      "relevance_score": 5,
+      "signal_type": "Engineering Blog",
+      "one_sentence_takeaway": "Meta accelerates its migration to post-quantum cryptography in response to advances in AI-assisted cryptanalysis.",
+      "lead_institution": "Engineering at Meta",
+      "tags": [
+        "Post-Quantum Cryptography",
+        "AI Cryptanalysis",
+        "Security Engineering",
+        "Meta Engineering",
+        "Generative AI Trends"
+      ]
+    }
+  },
+  {
+    "title": "Highlights from Git 2.98",
+    "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "summary": "<p>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.</p>\n<p>The post <a href=\"https://blog.github.com/open-source/git/highlights-from-git-2-98/\">Highlights from Git 2.98</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "source": "The GitHub Blog",
+    "published": "2026-12-21T17:30:16+00:00",
+    "type": "repo",
+    "display_category": "Top Repo",
+    "processed": {
+      "id": 11,
+      "summary": "- **Version Control Update**: Releases **Git 2.98** with targeted throughput and storage optimizations.\n- **Performance Improvements**: Accelerates **pushes into large repositories** and optimizes object-sharing via **alternates**.\n- **Ecosystem Impact**: Prepares core repository tooling and developer workflows ahead of the upcoming **Git 3.0** transition.",
+      "key_results": [
+        "Releases Git 2.98 with core performance improvements.",
+        "Speeds up git push operations for large repositories.",
+        "Improves efficiency for repositories sharing objects via alternates.",
+        "Lays groundwork ahead of the upcoming Git 3.0 release.",
+        "Enhances scalability for large-scale engineering codebases."
+      ],
+      "relevance_score": 3,
+      "signal_type": "Release",
+      "one_sentence_takeaway": "GitHub highlights Git 2.98 performance improvements for large repository pushes and alternates ahead of Git 3.0.",
+      "lead_institution": "The GitHub Blog",
+      "tags": [
+        "Git 2.98",
+        "Git 3.0",
+        "Developer Tools",
+        "Version Control",
+        "Repository Performance"
+      ]
+    }
+  },
+  {
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+    "summary": "<p>Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/\">These are the Copilot skills GitHub employees use every day</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "source": "The GitHub Blog",
+    "published": "2026-12-21T16:00:00+00:00",
+    "type": "repo",
+    "display_category": "Top Repo",
+    "processed": {
+      "id": 0,
+      "summary": "\n- **Developer Workflows**: Highlights how five GitHub employees integrate **GitHub Copilot** skills into their daily engineering routines.\n- **Task Automation**: Covers practical automation patterns to reduce repetitive coding and operational overhead.\n- **Extensibility**: Points readers toward building custom **Copilot skills** tailored to individual or team workflows.",
+      "key_results": [
+        "Showcases real-world Copilot skill usage across five GitHub employees",
+        "Identifies repetitive engineering tasks suited for AI automation",
+        "Demonstrates the value of customizable developer assistant skills",
+        "Provides a starting point for creating custom Copilot skills",
+        "Lacks deep architectural benchmarks in the provided summary"
+      ],
+      "relevance_score": 4,
+      "signal_type": "Engineering Blog",
+      "one_sentence_takeaway": "GitHub shares how employees build and automate daily workflows using custom Copilot skills.",
+      "lead_institution": "The GitHub Blog",
+      "tags": [
+        "GitHub Copilot",
+        "Vibe Coding",
+        "Developer Productivity",
+        "Automation",
+        "AI Assistants"
+      ]
+    }
+  },
+  {
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "summary": "Animated 2026 roundup banner cycling \u201cTips for\u201d headlines across nine topics beside matching 3D everyday objects.",
+    "source": "AI",
+    "published": "2026-12-21T16:00:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 1,
+      "summary": "\n- **Roundup Overview**: Presents an animated visual collection of **70 tips and prompts** from 2026.\n- **Topical Breadth**: Organizes guidance across nine everyday subject areas paired with 3D illustrations.\n- **Technical Depth**: Serves primarily as a high-level consumer roundup rather than an engineering deep dive.",
+      "key_results": [
+        "Compiles 70 tips and prompts curated across 2026",
+        "Groups recommendations into nine distinct everyday topics",
+        "Uses an animated banner format with 3D visual elements",
+        "Targets general AI users rather than ML practitioners",
+        "Contains no technical architecture or evaluation metrics"
+      ],
+      "relevance_score": 2,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "AI Blog showcases 70 helpful tips and prompts from 2026 across nine everyday topics.",
+      "lead_institution": "AI",
+      "tags": [
+        "Prompt Engineering",
+        "AI Tips",
+        "Roundup",
+        "Consumer AI",
+        "Generative AI Trends"
+      ]
+    }
+  },
+  {
+    "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+    "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+    "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
+    "source": "Artificial Intelligence",
+    "published": "2026-12-21T19:48:44+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 4,
+      "summary": "\n- **Agentic Modernization**: SnapLogic built **SLIM** (SnapLogic Intelligent Modernizer) on **Amazon Bedrock AgentCore** to automate legacy ETL migrations.\n- **Lifecycle Coverage**: Automates an end-to-end five-phase migration workflow without custom agent infrastructure.\n- **Business Impact**: Managed runtime execution helped reduce migration costs by up to **80%** and accelerated production delivery.",
+      "key_results": [
+        "Automates a five-phase legacy ETL migration lifecycle via SLIM",
+        "Builds on Amazon Bedrock AgentCore managed agent runtime",
+        "Cuts customer migration costs by up to 80%",
+        "Eliminates the need to build bespoke agent orchestration infrastructure",
+        "Accelerates transition from prototype concept to production deployment"
+      ],
+      "relevance_score": 6,
+      "signal_type": "Engineering Blog",
+      "one_sentence_takeaway": "SnapLogic builds SLIM on Amazon Bedrock AgentCore to automate legacy ETL migrations and cut costs by 80%.",
+      "lead_institution": "Artificial Intelligence",
+      "tags": [
+        "LLM Agents",
+        "Legacy Migration",
+        "Amazon Bedrock AgentCore",
+        "ETL",
+        "Enterprise AI"
+      ]
+    }
+  },
+  {
+    "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+    "link": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+    "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
+    "source": "Artificial Intelligence",
+    "published": "2026-12-21T19:01:49+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 5,
+      "summary": "\n- **Next-Gen Interconnect**: Introduces **EFAv5**, the fifth-generation Elastic Fabric Adapter engineered on the **AWS Nitro System**.\n- **Hardware Support**: Deploys across Amazon EC2 **P7n UltraServers**, **Trn3SR**, **Trn4**, and **C9gn** instances for distributed compute.\n- **Performance Gains**: Delivers up to **10x higher message rates**, **4x greater throughput**, and substantially lower latency over EFAv4.",
+      "key_results": [
+        "Delivers up to 10x message rate improvement over EFAv4",
+        "Achieves 4x higher network throughput on Nitro-based instances",
+        "Provides a major step-change reduction in communication latency",
+        "Supports EC2 P7n UltraServers, Trn3SR, Trn4, and C9gn instances",
+        "Reviews a decade of AWS Nitro hardware-software co-design principles"
+      ],
+      "relevance_score": 5,
+      "signal_type": "Release",
+      "one_sentence_takeaway": "AWS unveils fifth-generation EFAv5 networking on Nitro, delivering 10x message rates and 4x throughput.",
+      "lead_institution": "Artificial Intelligence",
+      "tags": [
+        "AWS Nitro",
+        "Distributed Training",
+        "ML Infrastructure",
+        "High-Speed Networking",
+        "Trainium"
+      ]
+    }
+  },
+  {
+    "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+    "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+    "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision traceable and cheap to repeat at scale.",
+    "source": "Artificial Intelligence",
+    "published": "2026-12-21T19:00:09+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 6,
+      "summary": "\n- **Rule Discovery Pattern**: Uses generative AI on **Amazon Bedrock** once to infer document linkage rules from sample bundles lacking shared identifiers.\n- **Deterministic Execution**: Compiles discovered logic into deterministic **SQL** executed at scale inside **Amazon Redshift**.\n- **Auditability and Cost**: Ensures financial audit decisions remain fully traceable, repeatable, and inexpensive compared to per-document LLM inference.",
+      "key_results": [
+        "Links financial audit documents that share no common primary key",
+        "Runs generative AI once offline to discover linkage heuristics",
+        "Encodes AI-discovered rules into deterministic Amazon Redshift SQL",
+        "Preserves full audit traceability for every document linkage decision",
+        "Avoids recurring LLM inference costs during large-scale processing"
+      ],
+      "relevance_score": 7,
+      "signal_type": "Engineering Blog",
+      "one_sentence_takeaway": "AWS demonstrates using generative AI once to extract document linkage rules into deterministic Amazon Redshift SQL.",
+      "lead_institution": "Artificial Intelligence",
+      "tags": [
+        "Generative AI Trends",
+        "Amazon Bedrock",
+        "Amazon Redshift",
+        "Document Processing",
+        "Deterministic SQL"
+      ]
+    }
+  },
+  {
+    "title": "Building a Real-Time Ads Entity Graph",
+    "link": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "summary": "<p>By: <a href=\"https://www.linkedin.com/in/thegerardtaylor/\"><em>Gerard Taylor</em></a><em>, </em><a href=\"https://www.linkedin.com/in/gpesma/\"><em>George Pesmazoglou</em></a><em>, </em><a href=\"https://www.linkedin.com/in/quesadaalejandro/\"><em>Alejandro Quesada</em></a><em> and </em><a href=\"https://www.linkedin.com/in/nathaniel-navarro/\"><em>Nathaniel Navarro</em></a></p><p>Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts, each account holds campaigns (the contracts that say what the advertiser has bought), and each campaign breaks down into line items, the units that are targeted, priced and delivered. Any one of these entities is easy to describe on their own. Often the most important questions span across\u00a0them:</p><ul><li><em>Which line items under this advertiser are pacing behind plan this\u00a0quarter?</em></li><li><em>Which advertisers have line items at risk of under-delivering this\u00a0quarter?</em></li><li><em>If a campaign changes, what else changes with\u00a0it?</em></li></ul><p>These entities all live and are owned and operated by various teams contributing to Netflix\u2019s <a href=\"https://netflixtechblog.com/how-netflix-scales-its-api-with-graphql-federation-part-1-ae3557c187e2\">Federated GraphQL (GQL) Gateway</a>. This presents several advantages, but a few drawbacks as well. For example, if we want to be able to answer the aforementioned questions, we are bound by service boundary constraints and the unidirectional nature of GQL, which may make \u201c<em>which advertisers have line items at risk of under-delivering this quarter</em>\u201d difficult given its inversion of the entity hierarchy posed\u00a0below.</p><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*nYYOGO6f_et4tF7_Q3IQ4g.png\" /><figcaption><strong>Figure 1. </strong><em>Today the entity tree in GQL only points downward (left). Questions like \u201cwhich advertisers have line items at risk?\u201d need edges that can be walked in both directions (right).</em></figcaption></figure><p>For a client, or agent, to identify where to start can be challenging, compute intensive due to the N+1 associated with the query engine, and sometimes not possible without playing a metaphorical game of <a href=\"https://www.netflix.com/games/81984005\">Boggle</a> or Twister (as depicted going from line item to advertiser). What we needed is a way to <em>traverse </em>our entities in any direction, filter, aggregate, and search across a precomputed graph representation of the Ads subgraph slice of our Federated GQL\u00a0Gateway.</p><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*YNZJzJUU6Abbu-eO8YRuSw.png\" /><figcaption><strong>Figure 2.</strong> <em>Walking the red edges answers the inverted question in one traversal.</em></figcaption></figure><p>You may be asking yourself why we are prevented from extending advertisers with a line item reference or vice versa given the federated schema? While technically possible, in many cases, when entities are hops apart, the human coordination overhead, implied hidden layer contracts, and the new found couplings in storage and service can make this prohibitively expensive; and in an environment where the business evolves quickly, as our ads space does, the aforementioned way of expressing an intentional and usable ontology does not scale well and works against one of Netflix\u2019s core tenets of being highly aligned and loosely\u00a0coupled.</p><p>Enter Ads Entity Graph. It is an entity-centric platform that facilitates read and write over an <a href=\"https://aws.amazon.com/neptune/\">Amazon Neptune</a> cluster with other bells and whistles (which we will explore in future blog posts\u200a\u2014\u200alook forward!). Today the graph holds 245 entity types, ~65M<strong> </strong>vertices and ~100M<strong> </strong>edges (or ~165M graph elements), absorbing up to ~8k element upserts a second across all entities and staying seconds behind their sources; we anticipate it will grow 10x. Ads Entity Graph is a queryable mirror of the source-of-truth datastore rather than a replacement for them; it is optimized for traversal and secure access, similar to our <a href=\"https://netflixtechblog.com/how-netflix-content-engineering-makes-a-federated-graph-searchable-5c0c1c7d7eaf\">solution in the search space</a>. This post is one of 2, and covers how we built the real-time graph. In our next post, we will cover the query layer on top of it that lets people and agents ask questions in natural language.</p><h3><strong>Building The\u00a0Graph</strong></h3><p>As mentioned we store our Ads Entity Graph in Amazon Neptune as a labeled property graph (LPG) and query it with <a href=\"https://tinkerpop.apache.org/gremlin.html\">Gremlin</a>. Neptune has a single-writer architecture so it must scale vertically; its readers can scale horizontally to 15 read replicas. This fits our current workload and future forecast. Writes are a steady stream of CDC upserts with occasional backfill bursts, while reads come from many services and agents at\u00a0once.</p><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*J-qudCfLsQMfP_iu9AMtrQ.png\" /><figcaption><strong>Figure 3: </strong><em>One enrichment feeds two sinks, so Iceberg and Neptune receive identical records. Each entity gets its own </em><a href=\"https://netflixtechblog.com/data-mesh-a-data-movement-and-processing-platform-netflix-1288bcab2873\"><em>Data Mesh pipeline</em></a> <em>(Netflix\u2019s platform for data movement and processing pipelines). A CDC source, GraphQL enrichment processor, and the two\u00a0sinks.</em></figcaption></figure><h4><strong>Real-time is a design constraint</strong></h4><p>Ads decisions are made on short timelines and the grounding to derive an answer should reflect the current status as closely as possible. We leaned into an event-driven write pipeline rather than temporal batches. Changes propagate from source systems to being visible in the graph continuously, typically landing within ~3s end to end rather than hours. What this event-driven notion of \u201creal-time\u201d does and does not guarantee:</p><ul><li><strong>The graph is eventually consistent.</strong> Changes in the sources of truth take time to appear in the graph. When updates arrive faster than the pipeline can process them, a backlog builds, and the graph falls further behind (typically during a backfill). Given sufficient capacity and time the pipeline can catch up. In the example below, in this particular entity, we have observed that new changes arrive within a 3s P50 and 10s\u00a0P99.</li></ul><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*Ah__rp7gdEiqR3mK60Qiew.png\" /><figcaption><strong>Figure 4. </strong><em>Pipeline capacity is approximately concurrency divided by how long each slot stays busy, so a slow sink can limit throughput as much as a slow API (i.e. C \u2248 N / (L\u0304 + S\u0304eff)). C is the estimated pipeline processing capacity in events/s. N is processor concurrency; L\u0304 is average API processing time; S\u0304eff is additional average time a processor slot remains occupied waiting for batch flush and sink completion. Time is in\u00a0seconds.</em></figcaption></figure><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/788/1*EBFjefZYOkBYdBzzZ-1TBg.png\" /><figcaption><strong>Figure 5.<em> </em></strong><em>Measured against the model in Figure 4 for one unlabeled entity over 24 hours: load peaks at 22.8 events/s, close to the 24.5 max capacity and above the 19.6 safe level (i.e. Csafe = C * 80%). Once the max capacity is exceeded a backlog will build. One event expands to N graph elements (vertices and\u00a0edges).</em></figcaption></figure><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/788/1*WY9yWUknKqEefSuNtClXUA.png\" /><figcaption><strong>Figure 6. </strong><em>To get L\u0304 we have to look at the average latency of the GQL enrichment calls. The visual depicts said enrichment calls latency (P50, P90, P99) for the unlabeled entity in Figure\u00a05.</em></figcaption></figure><ul><li><strong>The graph is not the source-of-truth.</strong> No entity in the graph is owned by the graph. This is a deliberate boundary: it lets us optimize the graph for traversal without taking on the responsibility of being the authoritative source. By extension, the graph is reconstructible from events. One challenge inherent to this mirror is that we must apply the same authorization rigor as the source of truth systems. To do so, the graph must contain a superset of the authoritative relations necessary to inform an authorization decision.</li></ul><h3><strong>Entities and the\u00a0model</strong></h3><p><a href=\"https://netflixtechblog.com/how-netflix-scales-its-api-with-graphql-federation-part-1-ae3557c187e2\">Netflix runs much of its business on GraphQL</a>. Each team exposes its data through its own <a href=\"https://netflix.github.io/dgs/\">GQL (DGS) service</a>, and a federation layer composes them into a single API, which is where an entity\u2019s full, current state can be assembled across services. Netflix\u2019s <a href=\"https://netflixtechblog.com/uda-unified-data-architecture-6a6aee261d8d\">Unified Data Architecture (UDA)</a> lifts each of those service schemas into its own formal domain model, expressed in <a href=\"https://www.w3.org/TR/rdf11-concepts/\">RDF</a>, that captures what each type is, how it is identified, and how it relates to other types. Once a type is modeled, it can be projected into whatever representation a system needs: the GQL query that fetches it, the Avro schema of the Iceberg table that stores its history, and the graph elements that represent it in the\u00a0graph.</p><p>Federation already has a notion of an entity: a type with a key that lets any service resolve it. In the UDA model, each of these becomes a keyed concept, and that is what we mean by an entity in this post: a business object with its own identity, such as an advertiser, an ad account or a line item. Everything else in a schema hangs off entities. Some values have no key and only make sense inside their parent, like an address. We call these value types. Others are references to other entities, like the ad account a line item belongs\u00a0to.</p><p>The entity is also the unit of ingestion. A pipeline ingests a small tree rooted at one entity: its own fields, its complex values in full, and only the keys of the entities it references. The full graph is many of these trees, joined wherever one entity\u2019s reference matches another entity\u2019s key. Every entity type in the Ads domain gets its own small, declarative pipeline on <a href=\"https://netflixtechblog.com/data-mesh-a-data-movement-and-processing-platform-netflix-1288bcab2873\">Data Mesh</a>, instead of one monolithic ingestion job. A bad change to one entity\u2019s projection cannot corrupt another\u2019s. We can add, change or retire an entity type without touching the\u00a0rest.</p><p>The same model drives every pipeline end to end. Once the entity is recognized as a subgraph of the model, we use it to programmatically create the enrichment query, the Iceberg table schema, the vertex and edge labels, the vertex and edge IDs, the fields the pipeline owns, and the names the read side queries by. Any concept in the model can be onboarded to the graph programmatically without affecting other pipelines, as we generate a completely new and independent pipeline.</p><p>What makes a type an entity is the fact that it has an identifier. GraphQL federation uses the @key annotation as a lookup key, but it is not enough to serve as the identifier as one type can have multiple keys. We created another annotation @primaryKey for this. The pipeline\u2019s CDC source key, the GraphQLs enrichment query argument and the id of the nodes and edges in Neptune are all based on that primary\u00a0key.</p><p>Here is an example subgraph with names shortened and fields trimmed. Two services own these types. The account service owns AdAccount, which is already in the graph and already lists its Campaigns. The campaign service owns Campaign, which is the type being onboarded. Flight has no @key and implicitly no identity of its own and only exists in relation to the Campaign that carries it, thus making it a value\u00a0type.</p><pre># Already in the graph: owned by the account service (other fields omitted)<br />type AdAccount @key(fields: &quot;id&quot;) @primaryKey(fields: &quot;id&quot;) {<br />  id: ID!<br />  name: String<br />  campaigns: [Campaign]<br />}<br /><br /># Being onboarded: owned by the campaign service (other fields omitted)<br />type Campaign @key(fields: &quot;id&quot;) @primaryKey(fields: &quot;id&quot;) {<br />  id: ID!<br />  name: String<br />  flight: Flight<br />}<br /><br /># Value Type<br />type Flight {<br />  startDateUTC: DateTime<br />  endDateUTC: DateTime<br />}</pre><p><strong>The domain\u00a0model</strong></p><p>UDA lifts the schema into a domain model. The model below that represents a superset shape of our graph, is written in <a href=\"https://netflixtechblog.com/uda-unified-data-architecture-6a6aee261d8d\">Upper</a>, a domain modelling language. UDA\u2019s small upper vocabulary is for classes, keys, attributes and relationships whereas the graphql:name ties each concept back to the GQL schema it originated from.</p><pre>adscampaigns:Campaign<br />      a              upper:DirectClass ;<br />      graphql:name   &quot;Campaign&quot; ;<br />      upper:primaryKey  ( adscampaigns:Campaign-id ) ;<br />      upper:lookupKey ( adscampaigns:Campaign-id ) ;<br />      upper:property adscampaigns:Campaign-id , adscampaigns:Campaign-name ,<br />                     adscampaigns:Campaign-flight .<br /><br />  # id and name are defined the same way (flight points at Flight, below)<br /><br />  adscampaigns:Flight                         # no key: value type<br />      a              upper:DirectClass ;<br />      graphql:name   &quot;Flight&quot; ;<br />      upper:property adscampaigns:Flight-startDateUTC, adscampaigns:Flight-endDateUTC .<br /><br />  # In the account model: AdAccount links to an entity owned by another model<br />  adsaccounts:AdAccount-campaigns<br />      a              upper:Relationship ;<br />      graphql:name   &quot;campaigns&quot; ;<br />      upper:class    adscampaigns:Campaign ;<br />      upper:minCount 0 .</pre><h4>Source</h4><p>To onboard an entity type, all we need is a change data capture (CDC) source that emits an entity\u2019s key whenever it changes, and that is keyspace-complete: replaying it from the start emits every key at least once. That lets a new pipeline backfill by replay, and since upserts are idempotent, replays are safe to\u00a0repeat.</p><h4>Enrichment</h4><p>A GraphQL enrichment processor (Flink) hydrates each key with the source of truth data by running the entity\u2019s enrichment query against the federated API. The query is a projection of the domain model. It expands value types inline and stops at any type that has its own key, selecting only that key. The generated GQL fragment for AdAccount below shows that the properties are enriched, but the associated Campaigns are <strong>not</strong> enriched.</p><pre>fragment AdAccountInstance on AdAccount {<br />   __typename<br />   id<br />   name<br />   # Generates Stubbed References to related Campaigns<br />   campaigns { __typename id }<br />}</pre><p>Campaigns are enriched with their own pipeline and associated enrichment fragment. The Campaign type has no understanding of the AdAccount that references it and is therefore completely decoupled.</p><pre>fragment CampaignInstance on Campaign {<br />   __typename<br />   id<br />   name<br />   # value type that is fully enriched on each campaign<br />   flight { startDateUTC endDateUTC }<br />}</pre><p><strong>The enriched record.</strong> When the CDC source emits the key c-1, the enrichment processor runs the query and produces this record. It travels as Avro and is shown here as\u00a0JSON:</p><pre>{<br />    &quot;__typename&quot;: &quot;Campaign&quot;,<br />    &quot;id&quot;: &quot;c-1&quot;,<br />    &quot;name&quot;: &quot;foo&quot;,<br />    &quot;flight&quot;: { <br />      &quot;startDateUTC&quot;: &quot;2026-09-01T00:00:00Z&quot;, <br />      &quot;endDateUTC&quot;: &quot;2026-10-01T00:00:00Z&quot; <br />    }<br />}</pre><p><strong>Sinks</strong></p><p>Data Mesh then passes the enriched output, as Avro records, to two\u00a0sinks.</p><ol><li>The <a href=\"https://iceberg.apache.org/\">Iceberg</a> sink writes it to the data warehouse for history, batch analysis and\u00a0audits.</li><li>The Neptune sink is new: it converts each record from Avro into LPG graph elements, consulting the UDA model for the shape. Each record becomes one idempotent Gremlin request built from <a href=\"https://tinkerpop.apache.org/docs/current/reference/\">mergeV and mergeE</a>, so replays need no coordination. In benchmarks the writer, on an r8g.24xlarge instance type, reached about 130k graph elements/s when running with a batch size of 50. If we were to regenerate the entire graph from scratch, given a steady ingestion rate of 130k elements/s and assume the ~165M ads elements and 0 upsert contention, it would take around ~21 minutes to re-populate the graph assuming 0 sink overhead.</li></ol><p>Both sinks receive the same records, so comparing the Iceberg tables with Neptune is a deterministic health check where we can validate compositional symmetry, while allowing leeway for inflight deltas. We are able to tune the frequency as necessary for a given entity, but default to checking every 30 minutes. Given the maturity of Data Mesh\u2019s Iceberg sink, triage of gaps should start with the Neptune\u00a0sink.</p><p><strong>From Avro to a property\u00a0graph</strong></p><p>The Avro-to-LPG, or the Neptune sink, conversion is where most of the engineering went. For every record, the graph sink has\u00a0to:</p><ul><li><strong>Give every vertex and edge a deterministic, unique ID</strong>. A keyed entity\u2019s ID is built from its domain, type and key values and composed in the form of: urn:nflx:uda:&lt;domain&gt;:&lt;entity type&gt;:&lt;encoded key values&gt; (e.g. urn:nflx:uda:bfg_adscampaigns:Campaign:c-1). A value type\u2019s ID is built from its parent and its position, or from a hash of its content when it sits in a list. An edge is named by its two endpoints and its label. Because IDs are deterministic, writes are idempotent: replaying an event changes\u00a0nothing.</li><li><strong>Map each record onto the model</strong>. Every field is matched to the concept it represents, which determines vertex labels, property names and native types. Fields typed as a union or interface are resolved to their concrete type at\u00a0runtime.</li><li><strong>Respect ownership and limits. </strong>Each sink rewrites only the fields and relationships the model says it owns, so a delete removes only what that pipeline wrote. A reference to another entity becomes an edge to a stub vertex that holds only the entity\u2019s key. Writing a stub never overwrites an existing vertex, so it doesn\u2019t matter whether the stub or the owner\u2019s full vertex lands first. Since GraphQL types can be extended by other DGSes, those extensions get onboarded by separate pipelines. Updates need to disambiguate between a base type and its extension, and only upsert the relevant\u00a0fields.</li><li><strong>Remove noise. </strong>Entity graph users may want to thin out the graph and remove noise, parts of the entity that are not of interest can be trimmed out or entire records may be not useful and can be dropped. UDA mints a unique uri for every concept or field in its model. Users can use that uri to specific field, and ask for it to be dropped, or the entire entity to be dropped if that field hold some\u00a0value.</li></ul><h3><strong>An End to End\u00a0Example</strong></h3><p>To see how the pieces fit, here is a small example: one ad account, a-42, with two campaigns, c-1 and c-2. We onboard the account pipeline first and the campaign pipeline later, and watch what each one does to the graph. In production, the pipelines run side by side and handle 1000s of events/s. In this example the order is important as the account refers to the campaigns that have not been ingested\u00a0yet.</p><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*sk2VPauiKThuCeuE7ReMug.png\" /><figcaption><strong>Figure 7. </strong><em>At t0 (or time 0),</em> the account pipeline is created and in the backfill, account a-42 <em>is upserted, which also writes a stub for each campaign referenced if it does not already exist. The stub holds the campaign\u2019s key, so the account pipeline never touches campaign\u00a0data.</em></figcaption></figure><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*TCutBMrKoJCaNQH4FKRrqg.png\" /><figcaption><strong>Figure 8. </strong><em>At t1,</em><strong> </strong><em>before the campaign pipeline is created and runs, campaigns c-1 and c-2 only exist as keys, and the account vertex for a-42 is already complete.</em></figcaption></figure><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*oAM8QcVEkxq1v12sG-QY4g.png\" /><figcaption><strong>Figure 9. </strong><em>At t2 and t3, the campaign pipeline is created and fills in the stubs for campaigns c-1 and c-2 without touching the account; the two pipelines never need to coordinate.</em></figcaption></figure><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*nudKTRVPUeLn9dUvOE3h0g.png\" /><figcaption><strong>Figure 10. </strong><em>At t4 and t5, campaigns c-1 and c-2 have enriched. With both pipelines running, this slice of the graph is complete. Flight has no key so it lives as a vertex under its campaign.</em></figcaption></figure><p>Onboarding an entity is the same mechanical process every time. Teams can contribute a new pipeline from an existing CDC source and the entity\u2019s model, and the enrichment query, schema, IDs and edges are all derived from the model. Stubs are filled in when the owner arrives, and nothing already running is touched. The physical composition of the Ads Entity Graph is the result of the contributions of those pipelines, but its value and potential for the business multiplies with the connections created.</p><h3><strong>What this bought\u00a0us</strong></h3><p>We now have a physically connected representation of the source-of-truth datastores across the Ads domain: 245 entity types from across numerous services, joined by their real relationships into one graph that typically stays within ~3s of source. Because every vertex and edge is derived from the same UDA model, the graph has a single, consistent shape, and because it is a mirror rather than a system of record, we can optimize it purely for traversal and authorization. Returning to our initial exemplar question: \u201c<em>which line items under this advertiser are at risk of under-delivering this quarter\u201d</em>\u200a\u2014\u200athrough GraphQL this requires at least 4 service calls (advertiser -&gt; account -&gt; campaign -&gt; line item). Through Ads Entity Graph the answer becomes 1 call. The inverted question, \u201c<em>which advertisers have line items at risk of under-delivering this quarter\u201d </em>cannot be expressed in GQL today, because the schema only points downward. Without having to ask owning teams to absorb additional complexity, the graph makes it a single traversal.</p><p>Through Ads Entity Graph a question\u2019s cost no longer grows with the number of services, or teams, it crosses, so we can scale reads in one place. The trade-off is the graph becomes a shared dependency, and Neptune\u2019s single writer is something we will keep an eye\u00a0on.</p><p>In our next post, we will show how we built an expressive query layer on top of it, so people and agents can ask natural language questions without learning Gremlin or the schema\u00a0itself.</p><h3><strong>Credits</strong></h3><p>Thanks to <a href=\"https://www.linkedin.com/in/ahutter/\">Alex Hutter</a>, <a href=\"https://www.linkedin.com/in/bartosz-balukiewicz/\">Bartosz Balukiewicz</a>, <a href=\"https://www.linkedin.com/in/haoyuan-h-98b587134\">Haoyuan He</a>, <a href=\"https://www.linkedin.com/in/clairezwang0612/\">Claire Wang</a>, <a href=\"https://www.linkedin.com/in/maksimilian-pekarets/\">Maksimilian Pekarets</a>, <a href=\"https://www.linkedin.com/in/suabass/\">Suliaman Abass</a>, <a href=\"https://www.linkedin.com/in/dkyrii/\">Dmytro Kyrii</a>, <a href=\"https://www.linkedin.com/in/razvan-gabriel-gatea/\">Razvan-Gabriel Gatea</a>, <a href=\"https://www.linkedin.com/in/kelkaraditya/\">Aditya Kelkar</a>, <a href=\"https://www.linkedin.com/in/stephenhuenneke/\">Stephen Huenneke</a>, <a href=\"https://www.linkedin.com/in/ruoyunzheng/\">Ruoyun Zheng</a>, <a href=\"https://www.linkedin.com/in/sebastian-buurman-95181665/\">Sebastian Buurman</a>, <a href=\"https://www.linkedin.com/in/jeffbalis/\">Jeff Balis</a>, <a href=\"https://www.linkedin.com/in/kartik894/\">Kartik Sathyanarayanan</a>, <a href=\"https://www.linkedin.com/in/bertails/\">Alexandre Bertails</a>, <a href=\"https://www.linkedin.com/in/ramprasad-srinivasan-6271ab24/\">Ramprasad Srinivasan</a>, <a href=\"https://www.linkedin.com/in/czhao/\">Charles\u00a0Zhao</a></p><img alt=\"\" height=\"1\" src=\"https://medium.com/_/stat?event=post.clientViewed&amp;referrerSource=full_rss&amp;postId=68e747e53371\" width=\"1\" /><hr /><p><a href=\"https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371\">Building a Real-Time Ads Entity Graph</a> was originally published in <a href=\"https://netflixtechblog.com\">Netflix TechBlog</a> on Medium, where people are continuing the conversation by highlighting and responding to this story.</p>",
+    "source": "Netflix TechBlog - Medium",
+    "published": "2026-12-21T18:20:37+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 9,
+      "summary": "\n- **Graph Architecture**: Netflix built an **Ads Entity Graph** over **Amazon Neptune** to overcome unidirectional constraints in its Federated GraphQL Gateway.\n- **Scale & Freshness**: Models **245 entity types**, **65M vertices**, and **100M edges**, ingesting up to **8k element upserts per second** with seconds-level lag.\n- **Agent & Client Queries**: Enables single-traversal bidirectional lookups across advertisers, campaigns, and line items without N+1 query overhead.",
+      "key_results": [
+        "Models 245 entity types, ~65M vertices, and ~100M edges in Neptune",
+        "Absorbs up to ~8k element upserts per second in near real time",
+        "Solves inverted hierarchy queries that federated GraphQL cannot walk upward",
+        "Eliminates cross-team schema coupling and N+1 query engine overhead",
+        "Enables clients and AI agents to traverse, filter, and aggregate entities"
+      ],
+      "relevance_score": 6,
+      "signal_type": "Engineering Blog",
+      "one_sentence_takeaway": "Netflix builds a real-time Ads Entity Graph on Amazon Neptune supporting 165M elements and bidirectional traversal.",
+      "lead_institution": "Netflix TechBlog - Medium",
+      "tags": [
+        "Knowledge Graphs",
+        "Amazon Neptune",
+        "GraphQL Federation",
+        "Real-Time Data",
+        "Agent Infrastructure"
+      ]
+    }
+  },
+  {
+    "title": "Hardening Neural Networks for Space",
+    "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+    "summary": "<p>With recent <a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\">excitement</a> on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments\u2014places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model\u2019s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model\u2019s performance. We introduce <a href=\"https://arxiv.org/abs/2610.27621\">Projection Healing</a>, a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2\u00d7 increase in survivability.</p>\n\n<!--more-->\n\n<p class=\"post-origin\">This post is based on the paper <a href=\"https://arxiv.org/abs/2610.27621\">A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals</a>.</p>\n\n<p style=\"text-align: center;\">\n<img alt=\"ATLAS detector at CERN, a nuclear reactor core, and the James Webb Space Telescope\" src=\"https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg\" width=\"100%\" />\n<br /><i><b>Where these failures show up.</b> High-radiation settings such as particle accelerators at CERN (left), a nuclear reactor core (center), and the James Webb Space Telescope (right). Instruments and flight software in these settings are already radiation-hardened. A deployed model usually is not. Image generated with Gemini.</i>\n</p>\n\n<h2 id=\"our-problem-even-a-single-particle-can-be-catastrophic\">Our problem: even a single particle can be catastrophic</h2>\n\n<p>Typical model weights are stored on a GPU\u2019s High Bandwidth Memory (HBM). The part that gives the HBM its \u201chigh bandwidth\u201d comes from stacking multiple layers of DRAM dies to cram more lanes to connect the memory to the compute die. For reference, DRAM stacks on an H100 are 12 layers deep.</p>\n\n<p style=\"text-align: center;\">\n<img alt=\"Stacked High Bandwidth Memory\" src=\"https://bair.berkeley.edu/static/blog/hardening-intelligence/image2.png\" width=\"80%\" />\n<br /><i><b>Stacked High Bandwidth Memory.</b> HBM reaches its bandwidth by stacking DRAM dies and connecting them with through-silicon vias. Source: Semiconductor Engineering.</i>\n</p>\n\n<p>This is great news, until a high-energy particle strikes the silicon. Whether it\u2019s from nuclear reactions or cosmic rays in space, these particles interact with our chips and can leave tracks of cascading charge that flips a stored bit as it dumps its kinetic energy into our equipment. Typically, modern memory includes error-correcting codes (ECC), but standard ECC is built for single-bit errors. In a stacked device, one particle can disturb cells both across a die and down through the stack. The result is an annoying cluster of corrupted cells\u2014a multi-bit upset\u2014which ECC struggles to correct. Left untreated, the model then runs on damaged weights, and when there is no label at inference time, performance fails silently.</p>\n\n<h2 id=\"our-solution-projection-healing\">Our solution: Projection Healing</h2>\n\n<p>To deal with this, we introduce Projection Healing. This gives the network a chance to detect any damage and correct it on the forward pass. The core idea rests on the manifold hypothesis: that real data, and after successful training a model\u2019s latent representations, lie on a low-dimensional surface embedded in a higher-dimensional ambient space. The simple exploit is that random perturbations like bit flips do not live on that surface, so a small (or big!) corruption tends to push a latent vector off the manifold the network expects.</p>\n\n<p style=\"text-align: center;\">\n<img alt=\"Off the manifold\" src=\"https://bair.berkeley.edu/static/blog/hardening-intelligence/image3.gif\" width=\"100%\" />\n<br /><i><b>Off the manifold.</b> Clean data lives on a lower-dimensional surface. A bit flip pushes a representation into one of the many directions that are not on that surface.</i>\n</p>\n\n<p>Designing an algorithm that is fault-tolerant to these bit flips then reduces to two questions: can we tell when a vector has left the manifold, and can we put it back?</p>\n\n<h3 id=\"detection\">Detection</h3>\n\n<p>First, detection isolates a <strong>syndrome</strong>, the part of the vector we will remove. Take a weight row or activation $\\mathbf{t}\\in\\mathbb{R}^{1\\times N}$ and a fixed rank-$k$ basis $B$ (we use the DCT-II basis, which can be recomputed at runtime). The first pass rebuilds $\\mathbf{t}$ in that subspace and scores each coordinate by how far it moved, normalized by the peak amplitude of the row:</p>\n\n\\[\\mathbf{t}_{\\mathrm{rec}} = \\mathbf{t}BB^{\\mathsf{T}}, \\qquad\n\\mathbf{s} = \\frac{(\\mathbf{t}-\\mathbf{t}_{\\mathrm{rec}})^{2}}{\\max(|\\mathbf{t}|)^{2}+\\epsilon}.\n\\tag{1}\\]\n\n<p>A vector that already lies in the subspace is unchanged by $BB^{\\mathsf{T}}$, so the syndrome $\\mathbf{s}$ in Equation (1) is zero and we leave it alone. A row is opened for repair only when that peak score is both large and concentrated in a few coordinates,</p>\n\n\\[f = \\mathbf{1}\\!\\left(\\max(\\mathbf{s})&gt;\\tau_{\\mathrm{flag}}\\;\\wedge\\;\\max(\\mathbf{s})&gt;2\\,\\mathrm{mean}(\\mathbf{s})+\\epsilon\\right),\n\\tag{2}\\]\n\n<p>and each coordinate then gets a blend weight from a steep logistic, gated by the row flag $f$:</p>\n\n\\[\\alpha_i = \\sigma\\!\\left(S(s_i-T)\\right)\\,f.\n\\tag{3}\\]\n\n<p>If $f=0$, Equation (3) sets every $\\alpha_i$ to zero. If the syndrome is large, $\\alpha_i$ near one marks that coordinate as damaged.</p>\n\n<p style=\"text-align: center;\">\n<img alt=\"Detection\" src=\"https://bair.berkeley.edu/static/blog/hardening-intelligence/image4.gif\" width=\"100%\" />\n<br /><i><b>Detection.</b> Project the vector and subtract, as in Equation (1). A difference of zero means the vector is left alone. A large difference is the syndrome, and Equation (3) marks those coordinates for repair.</i>\n</p>\n\n<h3 id=\"correction\">Correction</h3>\n\n<p>The blend weights $\\boldsymbol{\\alpha}$ from Equation (3) tell us which coordinates to repair and which to keep. That matters because a particle strike, given a particular memory layout, corrupts some entries of a weight row or activation and not others. Masking the flagged coordinates removes the spike, but a \u201chole\u201d is still not the same as a point on the manifold. We fill the hole by projecting only the surviving coordinates,</p>\n\n\\[\\mathbf{t}_{\\mathrm{clean}} = \\mathbf{t}\\odot(1-\\boldsymbol{\\alpha}), \\qquad\n\\mathbf{t}_{\\mathrm{rec2}} = \\mathbf{t}_{\\mathrm{clean}}BB^{\\mathsf{T}}.\n\\tag{4}\\]\n\n<p>A single projection is not enough. The operator $BB^{\\mathsf{T}}$ mixes coordinates, so applying it directly to the corrupted vector both sees the fault and keeps a piece of it, smearing the error across entries that were fine. Equation (4) avoids that by building the repair from $\\mathbf{t}_{\\mathrm{clean}}$. We then write the healed row as the healthy coordinates of the original plus the inpainted values only where the gate opened:</p>\n\n\\[\\mathbf{t}'\n= \\underbrace{\\mathbf{t}\\odot(1-\\boldsymbol{\\alpha})}_{\\text{healthy coordinates}}\n+ \\underbrace{\\mathbf{t}_{\\mathrm{rec2}}\\odot\\boldsymbol{\\alpha}}_{\\text{repaired coordinates}}.\n\\tag{5}\\]\n\n<p>Clean entries stay as they were. Damaged entries are replaced by values consistent with the subspace.</p>\n\n<p style=\"text-align: center;\">\n<img alt=\"Correction\" src=\"https://bair.berkeley.edu/static/blog/hardening-intelligence/image5.gif\" width=\"100%\" />\n<br /><i><b>Correction.</b> Once damaged coordinates are flagged, only those entries are repaired, and the missing values are filled back in from the subspace.</i>\n</p>\n\n<h2 id=\"getting-the-projection\">Getting the projection</h2>\n\n<p>So far the outlined method requires us to know what projection matrix to use beforehand. In training we align the weights and activations to a computable projection basis (at inference time) of one\u2019s choosing. We show in our work that the choice of basis isn\u2019t important, but the choice of dimension matters more. This process of alignment in training is part of the growing paradigm of fault-aware training.</p>\n\n<h2 id=\"what-we-found\">What we found</h2>\n\n<p>Putting this all together, Projection Healing gives roughly a 2\u00d7 increase in survivability relative to an unprotected network on commodity hardware. The method does not replace ECC, shielding, or redundant hardware. It is a check inside the model, and it can sit alongside those defenses.</p>\n\n<p>There is still a lot to do. The scrub schedule, how often a repaired value is written back, and how the same idea behaves in larger models are all open. Our work highlights that fault tolerance does not have to stop at the memory controller; instead, it can be designed into the network weights themselves.</p>\n\n<h2 id=\"citation\">Citation</h2>\n\n<div class=\"language-bibtex highlighter-rouge\"><div class=\"highlight\"><pre class=\"highlight\"><code><span class=\"nc\">@article</span><span class=\"p\">{</span><span class=\"nl\">ma2026radiationhardened</span><span class=\"p\">,</span>\n  <span class=\"na\">title</span><span class=\"p\">=</span><span class=\"s\">{A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals}</span><span class=\"p\">,</span>\n  <span class=\"na\">author</span><span class=\"p\">=</span><span class=\"s\">{Peter Xiangyuan Ma and Joshua S. Bloom}</span><span class=\"p\">,</span>\n  <span class=\"na\">year</span><span class=\"p\">=</span><span class=\"s\">{2026}</span><span class=\"p\">,</span>\n  <span class=\"na\">eprint</span><span class=\"p\">=</span><span class=\"s\">{2610.27621}</span><span class=\"p\">,</span>\n  <span class=\"na\">archivePrefix</span><span class=\"p\">=</span><span class=\"s\">{arXiv}</span><span class=\"p\">,</span>\n  <span class=\"na\">primaryClass</span><span class=\"p\">=</span><span class=\"s\">{cs.LG}</span><span class=\"p\">,</span>\n  <span class=\"na\">url</span><span class=\"p\">=</span><span class=\"s\">{https://arxiv.org/abs/2610.27621}</span>\n<span class=\"p\">}</span>\n</code></pre></div></div>",
+    "source": "The Berkeley Artificial Intelligence Research Blog",
+    "published": "2026-12-21T21:30:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 10,
+      "summary": "\n- **Radiation Fault Problem**: High-energy particles in space or reactors cause multi-bit upsets in stacked **HBM** memory, bypassing standard single-bit ECC and silently corrupting weights.\n- **Projection Healing**: Introduces a runtime defense grounded in the **manifold hypothesis** to detect and repair corrupted weights and activations during the forward pass.\n- **Efficiency & Resilience**: Operates without storing redundant network copies, achieving roughly a **2x increase in survivability** on commodity hardware.",
+      "key_results": [
+        "Addresses multi-bit upsets in stacked GPU High Bandwidth Memory",
+        "Exploits the manifold hypothesis to detect off-manifold latent corruptions",
+        "Repairs both weights and activations dynamically at inference time",
+        "Requires no redundant duplicate copies of neural network weights",
+        "Achieves ~2x higher model survivability on commodity hardware"
+      ],
+      "relevance_score": 6,
+      "signal_type": "Paper",
+      "one_sentence_takeaway": "UC Berkeley researchers introduce Projection Healing, boosting neural network survivability 2x against radiation-induced bit flips.",
+      "lead_institution": "UC Berkeley (BAIR)",
+      "tags": [
+        "Fault Tolerance",
+        "Quantized Neural Networks",
+        "Space Computing",
+        "Inference Reliability",
+        "Manifold Hypothesis"
       ]
     }
   },
@@ -182,37 +647,6 @@
         "DevSecOps",
         "Code Analysis",
         "Automation"
-      ]
-    }
-  },
-  {
-    "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-    "source": "AI",
-    "published": "2026-12-18T16:00:00+00:00",
-    "type": "blog",
-    "display_category": "Top News",
-    "processed": {
-      "id": 8,
-      "summary": "<br>\u2022 Presents a vision for the **agentic era** with breakthroughs in robotics and foundation models.<br>\u2022 Highlights **Gemini Neon** and **Gemma 4** as core components of future autonomous systems.<br>\u2022 Visualizes the integration of AI agents in physical environments like **robotics** and household tasks.",
-      "key_results": [
-        "Introduction of Gemini Neon architecture vision",
-        "Roadmap for Gemma 4 development",
-        "Advancements in AI-robotic integration",
-        "Vision for agentic workflows in daily life",
-        "Strategic focus on multimodal agent autonomy"
-      ],
-      "relevance_score": 8,
-      "signal_type": "General News",
-      "one_sentence_takeaway": "Google provides a 2026 visionary review, highlighting Gemini Neon and Gemma 4 as cornerstones for the upcoming agentic era.",
-      "lead_institution": "Google",
-      "tags": [
-        "LLM Agents",
-        "Gemini Neon",
-        "Gemma 4",
-        "Robotics",
-        "Future AI"
       ]
     }
   },
@@ -461,37 +895,6 @@
         "Vibe Coding",
         "Claude",
         "Software Engineering"
-      ]
-    }
-  },
-  {
-    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
-    "link": "https://compute.cheap/models/deepseek-v4-1-flash",
-    "summary": "<p>Article URL: <a href=\"https://compute.cheap/models/deepseek-v4-1-flash\">https://compute.cheap/models/deepseek-v4-1-flash</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972876\">https://news.ycombinator.com/item?id=50972876</a></p>\n<p>Points: 468</p>\n<p># Comments: 228</p>",
-    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
-    "published": "2026-12-20T02:44:21+00:00",
-    "type": "blog",
-    "display_category": "Top News",
-    "processed": {
-      "id": 8,
-      "summary": "\n* Showcases high-speed inference for the **DeepSeek v4.1 Flash** model on optimized hardware.\n* Discusses the deployment of **uncensored** models for unrestricted research and application use.\n* Analyzes the **cost-per-token** efficiency of the 1214 Flash variant compared to mainstream APIs.",
-      "key_results": [
-        "Achieved a peak throughput of 812 tokens per second.",
-        "Utilizes a 'Flash' architecture optimized for low-latency response.",
-        "Offers a cheaper alternative to centralized API providers like OpenAI/Anthropic.",
-        "Maintains high reasoning capability despite the smaller model footprint.",
-        "Supports uncensored workflows for specific developer use cases."
-      ],
-      "relevance_score": 8,
-      "signal_type": "Release",
-      "one_sentence_takeaway": "Compute.cheap launches DeepSeek v4.1 Flash, delivering 812 tokens per second for high-performance uncensored AI tasks.",
-      "lead_institution": "Compute.cheap",
-      "tags": [
-        "Local LLMs",
-        "DeepSeek",
-        "Inference Speed",
-        "Inference Cost",
-        "Flash Attention"
       ]
     }
   },
@@ -806,37 +1209,6 @@
     }
   },
   {
-    "title": "Muse Video 2",
-    "link": "https://dev.meta.ai/models/muse-video",
-    "summary": "<p>Article URL: <a href=\"https://dev.meta.ai/models/muse-video\">https://dev.meta.ai/models/muse-video</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960160\">https://news.ycombinator.com/item?id=50960160</a></p>\n<p>Points: 117</p>\n<p># Comments: 91</p>",
-    "source": "Hacker News - Newest: \"\"OpenClaw\" \"Qwen\" \"TinyFish\" \"\"Seed\" \"2.0\"\" \"\"Seed\" \"2\"\" \"\"MCP\" \"support\"\" \"\"GPT-5\"\" \"\"Claude\" \"4\"\" \"\"Gemini\" \"3\"\" \"\"delegate\" \"work\"\" \"\"Gemini\" \"attackers\"\" \"\"MCP\"\"\"",
-    "published": "2026-12-19T01:23:13+00:00",
-    "type": "blog",
-    "display_category": "Top News",
-    "processed": {
-      "id": 8,
-      "summary": "\n\u2022 Meta AI released **Muse Video 2**, a next-generation video synthesis model with high temporal stability.\n\u2022 Architecture: Features improved **multimodal conditioning** for precise text-to-video and image-to-video generation.\n\u2022 Impact: Positions Meta as a primary competitor to Sora and Kling in the **generative video** space.",
-      "key_results": [
-        "Significant reduction in temporal flickering compared to version 1.",
-        "Higher resolution and higher frame-rate video output capabilities.",
-        "Support for complex motion sequences and character consistency.",
-        "Optimized inference path for faster video preview generation.",
-        "Improved adherence to complex, descriptive natural language prompts."
-      ],
-      "relevance_score": 8,
-      "signal_type": "Release",
-      "one_sentence_takeaway": "Meta AI launches Muse Video 2, delivering significant improvements in temporal consistency and resolution for generative video synthesis.",
-      "lead_institution": "Meta AI",
-      "tags": [
-        "Muse Video",
-        "Generative Video",
-        "Multimodal AI",
-        "Meta AI",
-        "Computer Vision"
-      ]
-    }
-  },
-  {
     "title": "Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning",
     "link": "http://arxiv.org/abs/2612.30012v1",
     "summary": "Understanding a 3D scene alone does not tell an embodied agent what it can safely do. Such judgments require interpreting geometric quantities relative to the agent's pose and, where relevant, its physical attributes. Existing evaluations cover quantitative scene geometry and qualitative relations from a given pose, leaving quantitative judgments grounded in the agent's configuration insufficiently examined. We introduce Embodied Situated Question Answering (ESQA), a benchmark of 170,251 questions in ScanNet scenes, with eleven tasks spanning situated perception, metric reasoning, and action-oriented geometric assessment. Each question specifies a numerical agent pose and, where needed, physical attributes, so that judgments depend on the agent's configuration as well as the scene. To support this reasoning, we address the separation between object-level visual features and the agent's pose, which is typically supplied as text for subsequent language-model reasoning. We propose SelfRel-a2o, which learns agent-object geometric representations through self-supervised consistency under joint scene-agent transformations and pose-conditioned reconstruction, then uses them for query-wise modulation of the corresponding visual features. On ESQA, our model improves pose-dependent measurement and action judgments, reaching relative-angle and relative-position threshold accuracies of 39.93% and 52.10%, 23.53 and 25.34 percentage points above the respective strongest competitors. SelfRel-a2o also consistently improves multiple object-level backbones on established situated question answering benchmarks and retains its benefits on robot-captured scenes without target-domain fine-tuning.",
@@ -895,37 +1267,6 @@
         "Scientific ML",
         "Scalable Computing",
         "Hamiltonian Learning"
-      ]
-    }
-  },
-  {
-    "title": "Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos",
-    "link": "http://arxiv.org/abs/2612.29983v1",
-    "summary": "Workplace agents serving multiple users at once must gather evidence from colleagues' private silos under scarce attention budgets. We argue that shared memory here is decided upstream, at acquisition time. Asking narrowly for one user discards records needed by peers. Asking broadly and forwarding raw replies leaks peer records. We propose Verified Joint Inquiry (VJI), which asks wide and delivers narrow. A joint LLM planner issues one shared query per turn for several users, pooling replies in Shared Receipt Memory (L1). A deterministic, fail-closed relational router derives each user's Task-Scoped Working Memory (L2), attaching an audited certificate of declared-demand equivalence with zero raw fallback. Across all 47 eligible development-disjoint PeopleJoin-QA organizations at one query per turn, VJI beats batch individual planning by +9.31 pp (p=0.0006). This gain replicates across runs, payload fees, and a second model family. It narrows when three queries fit per turn or budgets relax, and reverses on wide-table multi-query schemas. On identical shared receipts, verified routing cuts cataloged exposure by 75.7% over raw forwarding and nearly halves tasks with same-table peer-row exposure left by column projection. It raises adversarial safe-accuracy on cataloged (+8.85 pp) and open-semantic (+16.81 pp) audits, with zero false deliveries across 5,575 empirical and 25,007 admitted fuzzing certificates (62,500 pairs, 40.01% acceptance). Against narrower single-task acquisition, pooling more L1 cells trades higher residual open-semantic disclosure for accuracy.",
-    "source": "ArXiv",
-    "published": "2026-12-18T03:43:49+00:00",
-    "type": "paper",
-    "display_category": "Top Paper",
-    "processed": {
-      "id": 6,
-      "summary": "\n- Introduces **Verified Joint Inquiry (VJI)**, a multi-user agent architecture that pools queries across organizational silos while maintaining privacy.\n- Features a **two-tier memory architecture** (L1 Shared Receipt, L2 Task-Scoped) managed by a fail-closed relational router.\n- Uses **audited certificates** of demand equivalence to prevent raw data leaks between peer records.",
-      "key_results": [
-        "Outperforms individual planning by 9.31 percentage points in multi-user QA.",
-        "Reduces cataloged data exposure by 75.7% compared to raw forwarding.",
-        "Increases adversarial safe-accuracy by up to 16.81 percentage points.",
-        "Achieved zero false deliveries across 25,007 fuzzing certificates.",
-        "Proves effective at scaling shared information acquisition under scarce attention budgets."
-      ],
-      "relevance_score": 9,
-      "signal_type": "Paper",
-      "one_sentence_takeaway": "Researchers introduce Verified Joint Inquiry to enable multi-user agents to pool data acquisition while enforcing strict task-scoped privacy boundaries.",
-      "lead_institution": "ArXiv",
-      "tags": [
-        "LLM Agents",
-        "Privacy",
-        "Shared Memory",
-        "Multi-agent Systems",
-        "Enterprise AI"
       ]
     }
   },
@@ -1240,37 +1581,6 @@
     }
   },
   {
-    "title": "Reducing KV Cache Restoration Stalls in LLM Serving",
-    "link": "http://arxiv.org/abs/2612.29939v1",
-    "summary": "Overlapping KV cache restoration with inference is a common approach to hiding the latency of fetching KV caches from CPU memory in LLM serving. However, we find that existing approaches suffer from substantial inference stalls, with mean time to first token (TTFT) reaching up to 24$\\times$ that of ideal restoration. Our analysis reveals that these stalls stem from three sources: excessive copy submission overhead on the CPU, head-of-line blocking on the DMA engine, and resource contention on streaming multiprocessors (SMs). To address these bottlenecks, we propose Perry, a KV cache restoration engine that coordinates data movement across the CPU, DMA engine, and SMs. Perry isolates latency-critical model input transfers from bulk KV cache transfers and aggregates fine-grained copies into large DMA transfers followed by lightweight GPU-local scattering. Experimental results show that Perry reduces mean TTFT by 15%-96% and mean end-to-end latency by 5%-92% over state-of-the-art approaches, while achieving 95% of the available PCIe bandwidth.",
-    "source": "ArXiv",
-    "published": "2026-12-18T03:06:19+00:00",
-    "type": "paper",
-    "display_category": "Top Paper",
-    "processed": {
-      "id": 7,
-      "summary": "\n- Proposes **Perry**, a specialized engine to reduce **KV cache restoration stalls** in LLM serving environments.\n- Coordinates data movement across CPU, DMA, and SMs to minimize head-of-line blocking and resource contention.\n- Implements a strategy of aggregating fine-grained copies into large DMA transfers followed by **GPU-local scattering**.",
-      "key_results": [
-        "Reduced mean Time to First Token (TTFT) by 15% to 96% compared to current state-of-the-art methods.",
-        "Achieved 95% of available PCIe bandwidth utilization for KV cache transfers.",
-        "Decreased mean end-to-end latency by up to 92% in heavy serving workloads.",
-        "Identified and mitigated the impact of SM resource contention on inference performance.",
-        "Proved effective at isolating latency-critical input transfers from bulk cache restoration data."
-      ],
-      "relevance_score": 9,
-      "signal_type": "Paper",
-      "one_sentence_takeaway": "Tsinghua University introduces Perry, a KV cache restoration engine that drastically reduces TTFT and inference latency via optimized data movement.",
-      "lead_institution": "Tsinghua University",
-      "tags": [
-        "Local LLMs",
-        "LLM Serving",
-        "System Optimization",
-        "KV Cache",
-        "Inference Efficiency"
-      ]
-    }
-  },
-  {
     "title": "Does the LLM Earn Its Place? Benchmark Validity and a Deployable Cascade for LLM-Based CVE Triage",
     "link": "http://arxiv.org/abs/2612.29935v1",
     "summary": "Cyber-threat-intelligence teams triaging newly disclosed CVEs need to separate remote code execution (RCE), server-side request forgery (SSRF) and XML external entity (XXE) disclosures, the three classes most commonly chained into cloud credential theft. Large language models are increasingly proposed as the classifier for this step. But LLM evaluations skip two things a deployed pipeline actually needs. The first is a lexical baseline and the second is a signal that tells an operator when to escalate. Self-reported model confidence is uncalibrated and model-dependent, and prompt whitespace alone can move accuracy. To solve these problems we propose (i) a cascade that invokes the LLM only when the regex does not name the class in the description, reaching 0.963 accuracy on a 1,446-CVE pool while sending only 7.3% of entries to the model, which beats keyword-only and LLM-on-everything at a very low inference cost; (ii) an auditable codebook-based annotation method that replaces free-form classification with constrained rule application; and (iii) a head-to-head comparison of three selective-prediction signals, finding that label agreement across runs is the best-calibrated escalation signal.",
@@ -1298,37 +1608,6 @@
         "AI Evaluation",
         "Model Cascading",
         "Inference Optimization"
-      ]
-    }
-  },
-  {
-    "title": "TRIM: Training-Free Retrieval from Intermediate Model States",
-    "link": "http://arxiv.org/abs/2612.29933v1",
-    "summary": "Intermediate layers of large language models (LLMs) often perform poorly in dense retrieval when read out as a single vector. It remains unclear whether these layers lack retrieval-relevant information or the native readout fails to capture it. We introduce training-free retrieval from intermediate model states (TRIM), a framework combining theoretical analysis and retrieval interventions to investigate this question without training or modifying the underlying model. We bypass single-vector pooling and perform token-level matching on shallow states. Even very shallow layers recover substantial retrieval performance despite near-zero performance with the native readout, indicating that retrieval-relevant evidence is already present but remains distributed across tokens. Re-aggregating token states using the model's own attention substantially improves single-vector retrieval at middle depths, suggesting that incomplete aggregation limits the native readout. The geometry of the resulting embedding space largely explains the remaining gap. Training-free geometric calibration recovers more retrieval quality at deeper layers. These results reveal a depth-dependent transition from distributed retrieval evidence to incomplete aggregation to geometric mismatch. We combine attention-based readout with geometric calibration in a training-free early-exit retrieval pipeline. Without updating the backbone or using relevance labels, the pipeline retains 91.6% of full-depth nDCG@10 across seven datasets. It reduces query encoding time by 26.8-30.5% in our timed setting.",
-    "source": "ArXiv",
-    "published": "2026-12-18T02:57:42+00:00",
-    "type": "paper",
-    "display_category": "Top Paper",
-    "processed": {
-      "id": 9,
-      "summary": "\n- Introduces **TRIM**, a training-free framework for **retrieval from intermediate LLM states**.\n- Uses token-level matching on shallow layers and attention-based re-aggregation to recover retrieval performance.\n- Applies **geometric calibration** to resolve embedding space mismatches in deeper layers without updating model weights.",
-      "key_results": [
-        "Retained 91.6% of full-depth nDCG@10 performance across seven diverse datasets.",
-        "Reduced query encoding time by up to 30.5% through an early-exit pipeline.",
-        "Discovered that retrieval-relevant evidence is present in very shallow layers but requires specific readout methods.",
-        "Outperformed native single-vector readouts at middle depths via attention-based re-aggregation.",
-        "Demonstrated a depth-dependent transition from distributed evidence to incomplete aggregation in LLMs."
-      ],
-      "relevance_score": 9,
-      "signal_type": "Paper",
-      "one_sentence_takeaway": "University of Michigan researchers present TRIM, a training-free method to achieve high-performance retrieval from early LLM layers for faster RAG.",
-      "lead_institution": "University of Michigan",
-      "tags": [
-        "RAG",
-        "Dense Retrieval",
-        "Model Efficiency",
-        "Embedding Geometry",
-        "Local LLMs"
       ]
     }
   }
