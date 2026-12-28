@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "title": "2026 Year in Review",
+    "link": "https://eugeneyan.com/writing/2026-review",
+    "summary": "Our first child, a new job at Anthropic, no more braces, and a bigger apartment.",
+    "source": "Eugene Yan",
+    "published": "2026-12-26T00:00:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 1,
+      "summary": "\n- **Career Transition**: Eugene Yan highlights starting a new position at **Anthropic**, an AI safety and research lab.\n- **Personal Milestones**: Summarizes major 2026 life updates, including welcoming a **first child** and moving to a **bigger apartment**.\n- **Technical Depth**: Serves strictly as a personal **year-in-review** note with no ML **architecture**, benchmarks, or engineering implementations discussed.",
+      "key_results": [
+        "Eugene Yan announced a new job at Anthropic.",
+        "Shared personal milestone of welcoming a first child in 2026.",
+        "Noted completing orthodontic treatment with no more braces.",
+        "Mentioned moving into a bigger apartment.",
+        "Contains no technical AI engineering details or research benchmarks."
+      ],
+      "relevance_score": 2,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "Eugene Yan shares 2026 personal milestones, including starting a new job at Anthropic.",
+      "lead_institution": "Eugene Yan",
+      "tags": [
+        "Year in Review",
+        "Anthropic",
+        "Career Update",
+        "Personal Blog",
+        "AI Industry"
+      ]
+    }
+  }
+]
