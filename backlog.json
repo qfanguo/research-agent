@@ -1,5 +1,67 @@
 [
   {
+    "title": "Re-architecting GitHub\u2019s DNS: Building a simpler, more resilient stack",
+    "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "summary": "<p>When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro\u2026</p>\n<p>The post <a href=\"https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/\">Re-architecting GitHub\u2019s DNS: Building a simpler, more resilient stack</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+    "source": "The GitHub Blog",
+    "published": "2026-12-28T16:00:00+00:00",
+    "type": "repo",
+    "display_category": "Top Repo",
+    "processed": {
+      "id": 1,
+      "summary": "- **Operational Bottleneck**: GitHub experienced difficulty pinpointing root causes during internal DNS failures across its **resolver**, **authoritative server**, and **record synchronization** layers.\n- **Stack Simplification**: The engineering team re-architected the internal **DNS stack** to reduce complexity and improve system resilience.\n- **Limited Scope**: The provided excerpt covers only the high-level problem statement without detailing the final implementation.",
+      "key_results": [
+        "Identified debugging ambiguity across resolvers, authoritative DNS servers, and sync systems",
+        "Re-architected GitHub's internal DNS infrastructure for greater simplicity",
+        "Focused engineering effort on improving overall stack resilience",
+        "Addressed root-cause isolation delays during internal lookup failures",
+        "No AI or ML components are involved in this infrastructure update"
+      ],
+      "relevance_score": 1,
+      "signal_type": "Engineering Blog",
+      "one_sentence_takeaway": "GitHub re-architects its internal DNS stack to simplify root-cause debugging and improve infrastructure resilience.",
+      "lead_institution": "The GitHub Blog",
+      "tags": [
+        "DNS",
+        "Infrastructure",
+        "Systems Engineering",
+        "Resilience",
+        "GitHub"
+      ]
+    }
+  },
+  {
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+    "source": "AI",
+    "published": "2026-12-28T16:00:00+00:00",
+    "type": "blog",
+    "display_category": "Top News",
+    "processed": {
+      "id": 2,
+      "summary": "- **Consumer Marketing**: The item describes a short promotional animation showcasing **Google Search** alongside 2027 New Year resolution products.\n- **Visual Format**: Varying color backgrounds display different consumer products inside a **2027** motif with a search bar overlay.\n- **No Technical Depth**: The snippet contains no architectural details, benchmarks, or ML engineering insights.",
+      "key_results": [
+        "Promotional post centered on 2027 consumer resolutions and product discovery",
+        "Highlights Google Search bar integration over rotating product visuals",
+        "Uses animated color backgrounds replacing the zero in 2027 with products",
+        "Contains zero technical details regarding underlying AI or search models",
+        "Penalized in relevance due to purely consumer-facing promotional nature"
+      ],
+      "relevance_score": 1,
+      "signal_type": "General News",
+      "one_sentence_takeaway": "Google showcases consumer Search shopping features for 2027 resolutions in a brief promotional animation.",
+      "lead_institution": "AI",
+      "tags": [
+        "Google Search",
+        "Consumer Product",
+        "Marketing",
+        "E-commerce",
+        "Animation"
+      ]
+    }
+  },
+  {
     "title": "2026 Year in Review",
     "link": "https://eugeneyan.com/writing/2026-review",
     "summary": "Our first child, a new job at Anthropic, no more braces, and a bigger apartment.",
